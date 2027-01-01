@@ -1,0 +1,67 @@
+{
+  "id": "owen_lars",
+  "appear_at": "ep4",
+  "states": [
+    {
+      "from": "ep4",
+      "name": {
+        "ja": "オーウェン・ラーズ",
+        "en": "Owen Lars"
+      },
+      "status": "dead",
+      "rank": "civilian",
+      "summary": {
+        "ja": "妻ベルーとともにルークを育てる。帝国軍がドロイドを追って農場を襲い、命を落とす。",
+        "en": "He raises Luke with his wife Beru and is killed when Imperial troops search the farm for the droids."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Owen_Lars",
+            "en": "https://starwars.fandom.com/wiki/Owen_Lars"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧",
+            "en": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep2",
+      "summary": {
+        "ja": "クリーグの息子で、父がシミと結婚したことでアナキンの義兄弟になっていた。",
+        "en": "The prequel shows that he was Cliegg's son and became Anakin's stepbrother when Cliegg married Shmi."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "spouse",
+      "target": "beru_lars",
+      "from": "ep4",
+      "reveal_at": "ep4",
+      "label": {
+        "ja": "夫婦",
+        "en": "Married"
+      }
+    },
+    {
+      "type": "child_of",
+      "target": "cliegg_lars",
+      "from": "ep2",
+      "reveal_at": "ep2",
+      "kind": "biological"
+    }
+  ]
+}

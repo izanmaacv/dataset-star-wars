@@ -1,0 +1,86 @@
+{
+  "id": "boba_fett",
+  "appear_at": "ep5",
+  "states": [
+    {
+      "from": "ep5",
+      "name": {
+        "ja": "ボバ・フェット",
+        "en": "Boba Fett"
+      },
+      "status": "alive",
+      "rank": "civilian",
+      "summary": {
+        "ja": "ベイダーの依頼を受けた賞金稼ぎ。ファルコンを追跡し、冷凍されたハンを引き取る。",
+        "en": "A bounty hunter hired by Vader. He tracks the Falcon and takes custody of the frozen Han."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Boba_Fett",
+            "en": "https://starwars.fandom.com/wiki/Boba_Fett"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/ボバ・フェット",
+            "en": "https://ja.wikipedia.org/wiki/ボバ・フェット"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep6",
+      "status": "unknown",
+      "summary": {
+        "ja": "ジャバのもとで戦いに巻き込まれ、サルラックの穴へ落ちる。生死は映画では描かれない。",
+        "en": "He falls into the Sarlacc pit during the fight at Jabba's barge. The film does not establish whether he survives."
+      }
+    },
+    {
+      "from": "ep2",
+      "summary": {
+        "ja": "ジャンゴの無改変のクローンで、彼の息子として育てられたことが明かされる。",
+        "en": "The prequel reveals that he is an unaltered clone of Jango and was raised as his son."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "darth_vader",
+      "from": "ep5",
+      "to": "ep5"
+    },
+    {
+      "type": "hostile",
+      "target": "han_solo",
+      "from": "ep5",
+      "to": "ep6"
+    },
+    {
+      "type": "serves",
+      "target": "jabba_the_hutt",
+      "from": "ep6",
+      "to": "ep6"
+    },
+    {
+      "type": "x_clone_of",
+      "target": "jango_fett",
+      "from": "ep2",
+      "reveal_at": "ep2",
+      "label": {
+        "ja": "無改変のクローン",
+        "en": "Unaltered clone"
+      }
+    }
+  ]
+}

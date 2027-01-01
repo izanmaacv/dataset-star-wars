@@ -1,0 +1,124 @@
+{
+  "id": "kylo_ren",
+  "appear_at": "ep7",
+  "states": [
+    {
+      "from": "ep7",
+      "name": {
+        "ja": "カイロ・レン",
+        "en": "Kylo Ren"
+      },
+      "status": "alive",
+      "rank": "officer",
+      "summary": {
+        "ja": "スノークに従うフォースの使い手。本名はベン・ソロ。スターキラー基地で父ハンを殺す。",
+        "en": "A Force user who follows Snoke. Born Ben Solo, he kills his father Han at Starkiller Base."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Kylo_Ren",
+            "en": "https://starwars.fandom.com/wiki/Kylo_Ren"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/カイロ・レン",
+            "en": "https://ja.wikipedia.org/wiki/カイロ・レン"
+          }
+        }
+      ],
+      "aliases": {
+        "ja": [
+          "ベン・ソロ"
+        ],
+        "en": [
+          "Ben Solo"
+        ]
+      },
+      "reveal_at": "ep7"
+    },
+    {
+      "from": "ep8",
+      "summary": {
+        "ja": "スノークを殺し、自ら最高指導者となる。クレイトでかつての師ルークと対峙する。",
+        "en": "He kills Snoke, takes over as Supreme Leader, and confronts his former master Luke on Crait."
+      },
+      "rank": "head",
+      "title": {
+        "ja": "最高指導者",
+        "en": "Supreme Leader"
+      }
+    },
+    {
+      "from": "ep9",
+      "status": "dead",
+      "summary": {
+        "ja": "暗黒面を捨て、ベン・ソロとしてレイを助ける。フォースで彼女を蘇らせたあと、命を落とす。",
+        "en": "He turns from the dark side and helps Rey as Ben Solo. He dies after restoring her to life through the Force."
+      },
+      "title": {
+        "ja": "元最高指導者",
+        "en": "Former Supreme Leader"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "child_of",
+      "target": "han_solo",
+      "from": "ep7",
+      "reveal_at": "ep7",
+      "kind": "biological"
+    },
+    {
+      "type": "child_of",
+      "target": "leia_organa",
+      "from": "ep7",
+      "reveal_at": "ep7",
+      "kind": "biological"
+    },
+    {
+      "type": "disciple_of",
+      "target": "luke_skywalker",
+      "from": "ep7",
+      "reveal_at": "ep7",
+      "label": {
+        "ja": "かつての師弟",
+        "en": "Former master and apprentice"
+      }
+    },
+    {
+      "type": "disciple_of",
+      "target": "snoke",
+      "from": "ep7",
+      "to": "ep7"
+    },
+    {
+      "type": "hostile",
+      "target": "snoke",
+      "from": "ep8",
+      "to": "ep8"
+    },
+    {
+      "type": "succeeds",
+      "target": "snoke",
+      "from": "ep8",
+      "to": "ep8"
+    },
+    {
+      "type": "hostile",
+      "target": "emperor",
+      "from": "ep9",
+      "to": "ep9"
+    }
+  ]
+}

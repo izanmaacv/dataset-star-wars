@@ -1,0 +1,85 @@
+{
+  "id": "chewbacca",
+  "appear_at": "ep4",
+  "states": [
+    {
+      "from": "ep4",
+      "name": {
+        "ja": "チューバッカ",
+        "en": "Chewbacca"
+      },
+      "status": "alive",
+      "rank": "member",
+      "summary": {
+        "ja": "ハンの相棒のウーキー。ファルコンの副操縦士として船を操り、仲間を助ける。",
+        "en": "The Wookiee is Han's partner and co-pilots the Millennium Falcon."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Chewbacca",
+            "en": "https://starwars.fandom.com/wiki/Chewbacca"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/チューバッカ",
+            "en": "https://ja.wikipedia.org/wiki/チューバッカ"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep3",
+      "summary": {
+        "ja": "クローン大戦中、キャッシークでヨーダの脱出を助けていたと分かる。",
+        "en": "The prequel shows him helping Yoda escape Kashyyyk during the Clone Wars."
+      }
+    },
+    {
+      "from": "ep7",
+      "summary": {
+        "ja": "ハンと再びファルコンに乗る。ハンを失ったあと、レイを乗せてルークを探しに行く。",
+        "en": "He reunites with Han aboard the Falcon. After Han's death he flies Rey to find Luke."
+      }
+    },
+    {
+      "from": "ep9",
+      "summary": {
+        "ja": "拘束されるが仲間に救出され、エクセゴルにはランドと援軍を連れて戻る。",
+        "en": "His friends rescue him from captivity. He later returns to Exegol with Lando and reinforcements."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "yoda",
+      "from": "ep3",
+      "reveal_at": "ep3",
+      "label": {
+        "ja": "キャッシークでの協力",
+        "en": "Allies on Kashyyyk"
+      }
+    },
+    {
+      "type": "ally",
+      "target": "rey",
+      "from": "ep7"
+    },
+    {
+      "type": "ally",
+      "target": "lando_calrissian",
+      "from": "ep9",
+      "to": "ep9"
+    }
+  ]
+}

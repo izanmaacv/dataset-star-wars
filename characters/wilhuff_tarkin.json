@@ -1,0 +1,60 @@
+{
+  "id": "wilhuff_tarkin",
+  "appear_at": "ep4",
+  "states": [
+    {
+      "from": "ep4",
+      "name": {
+        "ja": "ウィルハフ・ターキン",
+        "en": "Wilhuff Tarkin"
+      },
+      "status": "dead",
+      "rank": "officer",
+      "summary": {
+        "ja": "デス・スターを指揮し、オルデランの破壊を命じる。要塞が爆発した際に死亡する。",
+        "en": "He commands the Death Star and orders Alderaan's destruction. He dies when the station explodes."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Wilhuff_Tarkin",
+            "en": "https://starwars.fandom.com/wiki/Wilhuff_Tarkin"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/グランド・モフ・ウィルハフ・ターキン",
+            "en": "https://ja.wikipedia.org/wiki/グランド・モフ・ウィルハフ・ターキン"
+          }
+        }
+      ],
+      "title": {
+        "ja": "グランド・モフ",
+        "en": "Grand Moff"
+      }
+    },
+    {
+      "from": "ep3",
+      "summary": {
+        "ja": "帝国成立直後、建造中のデス・スターをベイダーや皇帝と見守っていた。",
+        "en": "He is seen with Vader and the Emperor observing the Death Star under construction."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "leia_organa",
+      "from": "ep4",
+      "to": "ep4"
+    }
+  ]
+}

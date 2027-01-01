@@ -1,0 +1,131 @@
+{
+  "id": "rey",
+  "appear_at": "ep7",
+  "states": [
+    {
+      "from": "ep7",
+      "name": {
+        "ja": "レイ",
+        "en": "Rey"
+      },
+      "status": "alive",
+      "rank": "civilian",
+      "summary": {
+        "ja": "ジャクーで廃品を集めていた。BB-8を助けたことで争いに巻き込まれ、フォースに目覚める。",
+        "en": "A scavenger on Jakku who is drawn into the conflict after helping BB-8 and discovers her ability to use the Force."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Rey",
+            "en": "https://starwars.fandom.com/wiki/Rey"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/レイ_(スター・ウォーズ)",
+            "en": "https://ja.wikipedia.org/wiki/レイ_(スター・ウォーズ)"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep8",
+      "summary": {
+        "ja": "ルークにフォースを学ぶ。レンと一時共闘するが、その後の誘いを拒んで仲間を救いに戻る。",
+        "en": "She learns from Luke and briefly fights alongside Ren, then refuses his offer and returns to help her friends."
+      }
+    },
+    {
+      "from": "ep9",
+      "summary": {
+        "ja": "パルパティーンの孫だと知る。彼をエクセゴルで倒し、レイ・スカイウォーカーと名乗る。",
+        "en": "She learns that Palpatine is her grandfather, defeats him on Exegol and takes the name Rey Skywalker."
+      },
+      "aliases": {
+        "ja": [
+          "レイ・スカイウォーカー"
+        ],
+        "en": [
+          "Rey Skywalker"
+        ]
+      },
+      "reveal_at": "ep9"
+    }
+  ],
+  "relations": [
+    {
+      "type": "friend",
+      "target": "finn",
+      "from": "ep7"
+    },
+    {
+      "type": "ally",
+      "target": "bb_8",
+      "from": "ep7"
+    },
+    {
+      "type": "hostile",
+      "target": "kylo_ren",
+      "from": "ep7",
+      "to": "ep8"
+    },
+    {
+      "type": "disciple_of",
+      "target": "luke_skywalker",
+      "from": "ep8",
+      "reveal_at": "ep8",
+      "label": {
+        "ja": "フォースの修行",
+        "en": "Force training"
+      }
+    },
+    {
+      "type": "hostile",
+      "target": "snoke",
+      "from": "ep8",
+      "to": "ep8"
+    },
+    {
+      "type": "disciple_of",
+      "target": "leia_organa",
+      "from": "ep9",
+      "reveal_at": "ep9",
+      "label": {
+        "ja": "ジェダイの修行",
+        "en": "Jedi training"
+      }
+    },
+    {
+      "type": "x_grandchild_of",
+      "target": "emperor",
+      "from": "ep9",
+      "reveal_at": "ep9"
+    },
+    {
+      "type": "hostile",
+      "target": "emperor",
+      "from": "ep9",
+      "to": "ep9"
+    },
+    {
+      "type": "ally",
+      "target": "kylo_ren",
+      "from": "ep9",
+      "to": "ep9",
+      "reveal_at": "ep9",
+      "label": {
+        "ja": "エクセゴルで共闘",
+        "en": "Fought together on Exegol"
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "c_3po",
+  "appear_at": "ep4",
+  "states": [
+    {
+      "from": "ep4",
+      "name": {
+        "ja": "C-3PO",
+        "en": "C-3PO"
+      },
+      "status": "alive",
+      "rank": "member",
+      "summary": {
+        "ja": "礼儀作法や翻訳を得意とするドロイド。R2-D2とともにタトゥイーンへ逃れる。",
+        "en": "A protocol and translation droid, he escapes to Tatooine with R2-D2."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/C-3PO",
+            "en": "https://starwars.fandom.com/wiki/C-3PO"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/C-3PO",
+            "en": "https://ja.wikipedia.org/wiki/C-3PO"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep6",
+      "summary": {
+        "ja": "エンドアでイウォークに神と間違われる。通訳となり、彼らと仲間をつなぐ。",
+        "en": "The Ewoks mistake him for a god. He translates between them and his friends on Endor."
+      }
+    },
+    {
+      "from": "ep1",
+      "summary": {
+        "ja": "幼いアナキンがタトゥイーンで組み立てていたことが明かされる。",
+        "en": "The prequel shows that young Anakin built him on Tatooine."
+      }
+    },
+    {
+      "from": "ep3",
+      "summary": {
+        "ja": "かつてパドメに付き添っていた。共和国崩壊のあと、記憶を消すようベイルが指示した。",
+        "en": "He once accompanied Padmé. After the Republic fell, Bail ordered that his memory be wiped."
+      }
+    },
+    {
+      "from": "ep9",
+      "summary": {
+        "ja": "シスの短剣の文字を訳すために記憶を消去されるが、後にR2-D2が復元する。",
+        "en": "His memory is erased so he can translate a Sith inscription, then restored by R2-D2."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "friend",
+      "target": "r2_d2",
+      "from": "ep4"
+    },
+    {
+      "type": "serves",
+      "target": "padme_amidala",
+      "from": "ep3",
+      "reveal_at": "ep3",
+      "label": {
+        "ja": "かつての主人",
+        "en": "Formerly served"
+      }
+    }
+  ]
+}

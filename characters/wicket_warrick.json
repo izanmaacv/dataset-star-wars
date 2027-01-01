@@ -1,0 +1,49 @@
+{
+  "id": "wicket_warrick",
+  "appear_at": "ep6",
+  "states": [
+    {
+      "from": "ep6",
+      "name": {
+        "ja": "ウィケット・W・ウォリック",
+        "en": "Wicket W. Warrick"
+      },
+      "status": "alive",
+      "rank": "member",
+      "summary": {
+        "ja": "森の月エンドアでレイアと出会い、彼女を仲間のもとへ案内するイウォーク。",
+        "en": "An Ewok on the forest moon of Endor who befriends Leia and brings her to his people."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Wicket_Wystri_Warrick",
+            "en": "https://starwars.fandom.com/wiki/Wicket_Wystri_Warrick"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/スター・ウォーズ_エピソード6/ジェダイの帰還",
+            "en": "https://ja.wikipedia.org/wiki/スター・ウォーズ_エピソード6/ジェダイの帰還"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep9",
+      "summary": {
+        "ja": "エンドアで空を見上げ、ファースト・オーダーの敗北を見届ける。",
+        "en": "He looks to the skies from Endor as the First Order falls."
+      }
+    }
+  ],
+  "relations": []
+}

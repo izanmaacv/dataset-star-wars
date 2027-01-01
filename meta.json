@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "id": "star-wars",
+  "title": { "ja": "スター・ウォーズ（エピソード1〜9）", "en": "Star Wars (Episodes I–IX)" },
+  "default_lang": "ja",
+  "supported_langs": ["ja", "en"],
+  "timeline_mode": "discrete",
+  "timeline": [
+    { "id": "ep4", "order": 1, "label": { "ja": "エピソード4／新たなる希望（1977）", "en": "Episode IV: A New Hope (1977)" } },
+    { "id": "ep5", "order": 2, "label": { "ja": "エピソード5／帝国の逆襲（1980）", "en": "Episode V: The Empire Strikes Back (1980)" } },
+    { "id": "ep6", "order": 3, "label": { "ja": "エピソード6／ジェダイの帰還（1983）", "en": "Episode VI: Return of the Jedi (1983)" } },
+    { "id": "ep1", "order": 4, "label": { "ja": "エピソード1／ファントム・メナス（1999）", "en": "Episode I: The Phantom Menace (1999)" } },
+    { "id": "ep2", "order": 5, "label": { "ja": "エピソード2／クローンの攻撃（2002）", "en": "Episode II: Attack of the Clones (2002)" } },
+    { "id": "ep3", "order": 6, "label": { "ja": "エピソード3／シスの復讐（2005）", "en": "Episode III: Revenge of the Sith (2005)" } },
+    { "id": "ep7", "order": 7, "label": { "ja": "エピソード7／フォースの覚醒（2015）", "en": "Episode VII: The Force Awakens (2015)" } },
+    { "id": "ep8", "order": 8, "label": { "ja": "エピソード8／最後のジェダイ（2017）", "en": "Episode VIII: The Last Jedi (2017)" } },
+    { "id": "ep9", "order": 9, "label": { "ja": "エピソード9／スカイウォーカーの夜明け（2019）", "en": "Episode IX: The Rise of Skywalker (2019)" } }
+  ],
+  "ranks": [
+    { "id": "civilian", "order": 1, "label": { "ja": "民間人", "en": "Civilian" } },
+    { "id": "member", "order": 2, "label": { "ja": "構成員", "en": "Member" } },
+    { "id": "officer", "order": 3, "label": { "ja": "指揮官", "en": "Officer" } },
+    { "id": "knight", "order": 4, "label": { "ja": "ジェダイ・ナイト", "en": "Jedi Knight" } },
+    { "id": "master", "order": 5, "label": { "ja": "ジェダイ・マスター", "en": "Jedi Master" } },
+    { "id": "head", "order": 6, "label": { "ja": "指導者", "en": "Leader" } }
+  ],
+  "custom_relation_types": [
+    {
+      "id": "x_grandchild_of",
+      "label": { "ja": "孫", "en": "Grandchild" },
+      "inverse_label": { "ja": "祖父母", "en": "Grandparent" },
+      "category": "kinship",
+      "directed": true,
+      "upper": "target",
+      "style": { "color": "#7c3aed", "line": "solid" },
+      "strength": 5
+    },
+    {
+      "id": "x_clone_of",
+      "label": { "ja": "クローン", "en": "Clone" },
+      "inverse_label": { "ja": "クローン元", "en": "Clone template" },
+      "category": "other",
+      "directed": true,
+      "upper": "target",
+      "style": { "color": "#64748b", "line": "dotted" },
+      "strength": 4
+    }
+  ],
+  "layout": {
+    "network": {
+      "arrangement": "boxes",
+      "direction_by": "faction",
+      "lineage": ["child_of", "disciple_of"]
+    },
+    "faction": { "group_by": "faction" }
+  }
+}

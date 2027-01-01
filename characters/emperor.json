@@ -1,0 +1,103 @@
+{
+  "id": "emperor",
+  "appear_at": "ep5",
+  "states": [
+    {
+      "from": "ep5",
+      "name": {
+        "ja": "銀河皇帝",
+        "en": "The Emperor"
+      },
+      "status": "alive",
+      "rank": "head",
+      "summary": {
+        "ja": "帝国を支配し、ベイダーにルークを警戒するよう命じる。",
+        "en": "The ruler of the Empire warns Vader about Luke."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Galactic_Emperor",
+            "en": "https://starwars.fandom.com/wiki/Galactic_Emperor"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/スター・ウォーズ_エピソード5/帝国の逆襲",
+            "en": "https://ja.wikipedia.org/wiki/スター・ウォーズ_エピソード5/帝国の逆襲"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep6",
+      "status": "dead",
+      "summary": {
+        "ja": "ルークを暗黒面に引き込もうとする。ルークを痛めつけた結果、ベイダーに投げ落とされる。",
+        "en": "He tries to turn Luke to the dark side. When he tortures Luke, Vader throws him down a shaft."
+      }
+    },
+    {
+      "from": "ep3",
+      "summary": {
+        "ja": "元老院議員から最高議長になったパルパティーンは、シス卿ダース・シディアスでもあった。共和国を帝国に変えた。",
+        "en": "The prequel reveals that Senator-turned-Chancellor Palpatine was the Sith Lord Darth Sidious. He transformed the Republic into the Empire."
+      },
+      "reveal_at": "ep3",
+      "name": {
+        "ja": "パルパティーン",
+        "en": "Palpatine"
+      },
+      "aliases": {
+        "ja": [
+          "シーヴ・パルパティーン",
+          "ダース・シディアス",
+          "銀河皇帝"
+        ],
+        "en": [
+          "Sheev Palpatine",
+          "Darth Sidious",
+          "The Emperor"
+        ]
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Darth_Sidious",
+            "en": "https://starwars.fandom.com/wiki/Darth_Sidious"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/ダース・シディアス",
+            "en": "https://ja.wikipedia.org/wiki/ダース・シディアス"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep9",
+      "summary": {
+        "ja": "エクセゴルで復活し、レイの祖父であることが明かされる。レイにフォースの稲妻を跳ね返されて滅びる。",
+        "en": "He returns on Exegol and is revealed as Rey's grandfather. She destroys him by reflecting his Force lightning."
+      }
+    }
+  ],
+  "relations": []
+}

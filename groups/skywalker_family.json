@@ -1,0 +1,106 @@
+{
+  "id": "skywalker_family",
+  "category": "house",
+  "appear_at": "ep4",
+  "color": "#7c3aed",
+  "states": [
+    {
+      "from": "ep4",
+      "name": {
+        "ja": "スカイウォーカー家",
+        "en": "Skywalker family"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "タトゥイーンで育ったルーク・スカイウォーカーの家系。",
+        "en": "The family of Luke Skywalker, who grew up on Tatooine."
+      }
+    },
+    {
+      "from": "ep5",
+      "summary": {
+        "ja": "ベイダーがルークの父だと名乗る。",
+        "en": "Vader identifies himself as Luke's father."
+      }
+    },
+    {
+      "from": "ep6",
+      "summary": {
+        "ja": "レイアはルークの双子の妹で、二人の父はアナキン・スカイウォーカーだと分かる。",
+        "en": "Leia is revealed to be Luke's twin, and their father is named as Anakin Skywalker."
+      }
+    },
+    {
+      "from": "ep3",
+      "summary": {
+        "ja": "双子を産んだのはパドメ。二人は別々の家で育てられた。",
+        "en": "Padmé gave birth to the twins, who were raised apart."
+      }
+    },
+    {
+      "from": "ep7",
+      "summary": {
+        "ja": "ハンとレイアの息子ベンが、カイロ・レンを名乗っている。",
+        "en": "Han and Leia's son Ben has taken the name Kylo Ren."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "luke_skywalker",
+      "from": "ep4",
+      "reveal_at": "ep4",
+      "role": {
+        "ja": "スカイウォーカー家",
+        "en": "Skywalker family"
+      }
+    },
+    {
+      "id": "darth_vader",
+      "from": "ep5",
+      "reveal_at": "ep5",
+      "role": {
+        "ja": "ルークの父",
+        "en": "Luke's father"
+      }
+    },
+    {
+      "id": "leia_organa",
+      "from": "ep6",
+      "reveal_at": "ep6",
+      "role": {
+        "ja": "ルークの双子の妹",
+        "en": "Luke's twin"
+      }
+    },
+    {
+      "id": "shmi_skywalker",
+      "from": "ep1",
+      "reveal_at": "ep1",
+      "role": {
+        "ja": "アナキンの母",
+        "en": "Anakin's mother"
+      }
+    },
+    {
+      "id": "padme_amidala",
+      "from": "ep2",
+      "reveal_at": "ep2",
+      "role": {
+        "ja": "アナキンの妻",
+        "en": "Anakin's wife"
+      }
+    },
+    {
+      "id": "kylo_ren",
+      "from": "ep7",
+      "reveal_at": "ep7",
+      "role": {
+        "ja": "レイアの息子",
+        "en": "Leia's son"
+      }
+    }
+  ],
+  "relations": []
+}

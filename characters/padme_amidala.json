@@ -1,0 +1,69 @@
+{
+  "id": "padme_amidala",
+  "appear_at": "ep1",
+  "states": [
+    {
+      "from": "ep1",
+      "name": {
+        "ja": "パドメ・アミダラ",
+        "en": "Padmé Amidala"
+      },
+      "status": "alive",
+      "rank": "head",
+      "summary": {
+        "ja": "通商連合に侵攻されたナブーの女王だった。侍女に変装し、グンガンと手を結んで故郷を奪還した。",
+        "en": "Queen of Naboo during the Trade Federation invasion. She traveled disguised as a handmaiden and won Gungan help to retake her home."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Padmé_Amidala",
+            "en": "https://starwars.fandom.com/wiki/Padmé_Amidala"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/パドメ・アミダラ",
+            "en": "https://ja.wikipedia.org/wiki/パドメ・アミダラ"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep2",
+      "summary": {
+        "ja": "ナブーの元老院議員を務めていた頃に命を狙われ、護衛を務めたアナキンとひそかに結婚した。",
+        "en": "As a senator for Naboo, she survived assassination attempts and secretly married Anakin, who had been assigned to protect her."
+      },
+      "rank": "officer"
+    },
+    {
+      "from": "ep3",
+      "status": "dead",
+      "summary": {
+        "ja": "暗黒面に落ちたアナキンを説得できず、双子のルークとレイアを産んだあと亡くなったことが明かされる。",
+        "en": "She failed to turn Anakin back from the dark side and died after giving birth to Luke and Leia."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "nute_gunray",
+      "from": "ep1",
+      "reveal_at": "ep1",
+      "label": {
+        "ja": "ナブー侵攻で対立",
+        "en": "Opponents in the invasion of Naboo"
+      }
+    }
+  ]
+}

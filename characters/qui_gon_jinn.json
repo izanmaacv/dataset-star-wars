@@ -1,0 +1,83 @@
+{
+  "id": "qui_gon_jinn",
+  "appear_at": "ep1",
+  "states": [
+    {
+      "from": "ep1",
+      "name": {
+        "ja": "クワイ＝ガン・ジン",
+        "en": "Qui-Gon Jinn"
+      },
+      "status": "dead",
+      "rank": "master",
+      "summary": {
+        "ja": "かつてオビ＝ワンを教え、幼いアナキンの素質を見抜いた。ナブーでダース・モールに敗れて亡くなった。",
+        "en": "Obi-Wan's former master saw potential in young Anakin. Darth Maul killed him on Naboo."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Qui-Gon_Jinn",
+            "en": "https://starwars.fandom.com/wiki/Qui-Gon_Jinn"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/クワイ＝ガン・ジン",
+            "en": "https://ja.wikipedia.org/wiki/クワイ＝ガン・ジン"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "darth_maul",
+      "from": "ep1",
+      "reveal_at": "ep1",
+      "label": {
+        "ja": "ナブーで対決",
+        "en": "Duel on Naboo"
+      }
+    },
+    {
+      "type": "ally",
+      "target": "padme_amidala",
+      "from": "ep1",
+      "reveal_at": "ep1",
+      "label": {
+        "ja": "ナブー脱出を支援",
+        "en": "Helped the queen escape Naboo"
+      }
+    },
+    {
+      "type": "ally",
+      "target": "darth_vader",
+      "from": "ep1",
+      "reveal_at": "ep1",
+      "label": {
+        "ja": "少年時代のアナキンを解放",
+        "en": "Helped young Anakin win freedom"
+      }
+    },
+    {
+      "type": "disciple_of",
+      "target": "count_dooku",
+      "from": "ep2",
+      "reveal_at": "ep2",
+      "label": {
+        "ja": "かつての師弟",
+        "en": "Former master and apprentice"
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "bail_organa",
+  "appear_at": "ep2",
+  "states": [
+    {
+      "from": "ep2",
+      "name": {
+        "ja": "ベイル・オーガナ",
+        "en": "Bail Organa"
+      },
+      "status": "alive",
+      "rank": "officer",
+      "summary": {
+        "ja": "オルデラン選出の元老院議員。分離主義勢力の台頭と、共和国の軍備をめぐる議論に立ち会った。",
+        "en": "A senator from Alderaan who saw the Republic debate building an army as the Separatists gained power."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Bail_Prestor_Organa",
+            "en": "https://starwars.fandom.com/wiki/Bail_Prestor_Organa"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧",
+            "en": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep3",
+      "summary": {
+        "ja": "ジェダイ粛清から逃れたヨーダらを助け、赤ん坊のレイアを引き取った。",
+        "en": "He helped Yoda and other survivors of the Jedi purge and took in baby Leia."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "yoda",
+      "from": "ep3",
+      "reveal_at": "ep3",
+      "label": {
+        "ja": "ジェダイ粛清からの脱出を支援",
+        "en": "Helped Yoda escape the Jedi purge"
+      }
+    }
+  ]
+}

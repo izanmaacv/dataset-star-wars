@@ -1,0 +1,143 @@
+{
+  "id": "jedi_order",
+  "category": "faction",
+  "appear_at": "ep4",
+  "color": "#2563eb",
+  "states": [
+    {
+      "from": "ep4",
+      "name": {
+        "ja": "ジェダイ・オーダー",
+        "en": "Jedi Order"
+      },
+      "status": "dissolved",
+      "summary": {
+        "ja": "かつて銀河の平和を守ったジェダイの組織。帝国の時代には、オビ＝ワンがその教えを伝える。",
+        "en": "The Jedi once defended peace in the galaxy. In the Imperial era, Obi-Wan passes on their teachings."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "スター・ウォーズ公式データバンク（英語）",
+            "en": "Official Star Wars Databank"
+          },
+          "url": {
+            "ja": "https://www.starwars.com/databank/jedi-order",
+            "en": "https://www.starwars.com/databank/jedi-order"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep1",
+      "summary": {
+        "ja": "共和国時代には評議会が組織を導き、クワイ＝ガンやオビ＝ワンを各地に派遣していた。",
+        "en": "In the Republic era the Jedi Council led the Order and sent Jedi such as Qui-Gon and Obi-Wan on missions."
+      }
+    },
+    {
+      "from": "ep3",
+      "summary": {
+        "ja": "共和国末期、オーダー66で多くのジェダイが殺された。オビ＝ワンやヨーダは生き延び、身を隠した。",
+        "en": "Order 66 killed much of the Order at the end of the Republic. Obi-Wan and Yoda survived and went into hiding."
+      }
+    },
+    {
+      "from": "ep7",
+      "summary": {
+        "ja": "ルークがジェダイを育てようとしたが、弟子の一人が暗黒面に転じ、再建は挫折した。",
+        "en": "Luke tried to train a new generation, but the effort collapsed after one pupil turned to the dark side."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "obi_wan_kenobi",
+      "from": "ep4",
+      "reveal_at": "ep4",
+      "role": {
+        "ja": "かつてのジェダイ",
+        "en": "Former Jedi"
+      }
+    },
+    {
+      "id": "yoda",
+      "from": "ep5",
+      "reveal_at": "ep5",
+      "role": {
+        "ja": "ジェダイ・マスター",
+        "en": "Jedi Master"
+      }
+    },
+    {
+      "id": "luke_skywalker",
+      "from": "ep6",
+      "reveal_at": "ep6",
+      "primary": true,
+      "role": {
+        "ja": "ジェダイ",
+        "en": "Jedi"
+      }
+    },
+    {
+      "id": "qui_gon_jinn",
+      "from": "ep1",
+      "reveal_at": "ep1",
+      "role": {
+        "ja": "かつてのジェダイ・マスター",
+        "en": "Former Jedi Master"
+      }
+    },
+    {
+      "id": "mace_windu",
+      "from": "ep1",
+      "reveal_at": "ep1",
+      "role": {
+        "ja": "かつての評議会メンバー",
+        "en": "Former Council member"
+      }
+    },
+    {
+      "id": "darth_vader",
+      "from": "ep6",
+      "reveal_at": "ep6",
+      "role": {
+        "ja": "光に戻ったジェダイ",
+        "en": "Jedi who returned to the light"
+      }
+    },
+    {
+      "id": "kylo_ren",
+      "from": "ep7",
+      "reveal_at": "ep7",
+      "role": {
+        "ja": "ルークのかつての弟子",
+        "en": "Former student of Luke"
+      }
+    },
+    {
+      "id": "rey",
+      "from": "ep9",
+      "reveal_at": "ep9",
+      "primary": true,
+      "role": {
+        "ja": "ジェダイ",
+        "en": "Jedi"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "galactic_republic",
+      "from": "ep1",
+      "to": "ep2",
+      "reveal_at": "ep1",
+      "label": {
+        "ja": "かつての共和国の守護者",
+        "en": "Former guardians of the Republic"
+      }
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "obi_wan_kenobi",
+  "appear_at": "ep4",
+  "states": [
+    {
+      "from": "ep4",
+      "name": {
+        "ja": "オビ＝ワン・ケノービ",
+        "en": "Obi-Wan Kenobi"
+      },
+      "status": "dead",
+      "rank": "knight",
+      "summary": {
+        "ja": "ベンと名乗るかつてのジェダイ。ルークを導き、デス・スターで元弟子ベイダーに倒される。",
+        "en": "The former Jedi, known as Ben, guides Luke and is killed by his former pupil Vader aboard the Death Star."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Obi-Wan_Kenobi",
+            "en": "https://starwars.fandom.com/wiki/Obi-Wan_Kenobi"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/オビ＝ワン・ケノービ",
+            "en": "https://ja.wikipedia.org/wiki/オビ＝ワン・ケノービ"
+          }
+        }
+      ],
+      "aliases": {
+        "ja": [
+          "ベン・ケノービ"
+        ],
+        "en": [
+          "Ben Kenobi"
+        ]
+      }
+    },
+    {
+      "from": "ep5",
+      "summary": {
+        "ja": "霊体となってルークの前に現れ、ダゴバのヨーダのもとへ向かうよう促す。",
+        "en": "As a Force spirit, he sends Luke to Yoda on Dagobah."
+      }
+    },
+    {
+      "from": "ep6",
+      "summary": {
+        "ja": "霊体として、レイアがルークの双子の妹だと明かす。",
+        "en": "As a Force spirit, he reveals that Leia is Luke's twin."
+      }
+    },
+    {
+      "from": "ep1",
+      "summary": {
+        "ja": "クワイ＝ガンの弟子だった頃が描かれる。師を失い、アナキンを育てる約束を引き受けた。",
+        "en": "The prequel shows his apprenticeship to Qui-Gon and his promise to train Anakin after his master's death."
+      }
+    },
+    {
+      "from": "ep2",
+      "summary": {
+        "ja": "アナキンを指導していた時期に、カミーノで共和国のためのクローン軍を発見した。",
+        "en": "While training Anakin, he discovered a clone army being built for the Republic on Kamino."
+      }
+    },
+    {
+      "from": "ep3",
+      "summary": {
+        "ja": "かつてムスタファーでベイダーと戦い、その後ルークをラーズ夫妻に託した。",
+        "en": "He once fought Vader on Mustafar and subsequently placed Luke in the Lars family's care."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "disciple_of",
+      "target": "yoda",
+      "from": "ep5",
+      "reveal_at": "ep5",
+      "label": {
+        "ja": "かつての指導",
+        "en": "Past Jedi instruction"
+      }
+    },
+    {
+      "type": "disciple_of",
+      "target": "qui_gon_jinn",
+      "from": "ep1",
+      "reveal_at": "ep1",
+      "label": {
+        "ja": "かつての師弟",
+        "en": "Former master and apprentice"
+      }
+    },
+    {
+      "type": "hostile",
+      "target": "darth_vader",
+      "from": "ep4",
+      "to": "ep4"
+    },
+    {
+      "type": "hostile",
+      "target": "darth_maul",
+      "from": "ep1",
+      "reveal_at": "ep1",
+      "label": {
+        "ja": "ナブーで対決",
+        "en": "Duel on Naboo"
+      }
+    },
+    {
+      "type": "hostile",
+      "target": "count_dooku",
+      "from": "ep2",
+      "reveal_at": "ep2",
+      "label": {
+        "ja": "ジオノーシスで対決",
+        "en": "Duel on Geonosis"
+      }
+    },
+    {
+      "type": "hostile",
+      "target": "general_grievous",
+      "from": "ep3",
+      "reveal_at": "ep3",
+      "label": {
+        "ja": "ウータパウで対決",
+        "en": "Duel on Utapau"
+      }
+    }
+  ]
+}

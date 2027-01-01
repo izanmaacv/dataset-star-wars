@@ -1,0 +1,71 @@
+{
+  "id": "count_dooku",
+  "appear_at": "ep2",
+  "states": [
+    {
+      "from": "ep2",
+      "name": {
+        "ja": "ドゥークー伯爵",
+        "en": "Count Dooku"
+      },
+      "status": "alive",
+      "rank": "head",
+      "summary": {
+        "ja": "かつてジェダイだった分離主義勢力の指導者。ジオノーシスでジェダイと戦い、シディアスのもとへ逃れた。",
+        "en": "A former Jedi who led the Separatists. He fought the Jedi on Geonosis and fled to Sidious."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Dooku",
+            "en": "https://starwars.fandom.com/wiki/Dooku"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/ドゥークー伯爵",
+            "en": "https://ja.wikipedia.org/wiki/ドゥークー伯爵"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep3",
+      "status": "dead",
+      "summary": {
+        "ja": "シスの弟子としてシディアスに従ったが、彼の指示を受けたアナキンに処刑された。",
+        "en": "He served Sidious as a Sith apprentice, but Anakin executed him at Sidious's urging."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "yoda",
+      "from": "ep2",
+      "reveal_at": "ep2",
+      "label": {
+        "ja": "ジオノーシスで対決",
+        "en": "Duel on Geonosis"
+      }
+    },
+    {
+      "type": "disciple_of",
+      "target": "emperor",
+      "from": "ep3",
+      "reveal_at": "ep3",
+      "label": {
+        "ja": "かつてのシスの師弟",
+        "en": "Former Sith apprenticeship"
+      }
+    }
+  ]
+}

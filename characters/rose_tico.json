@@ -1,0 +1,57 @@
+{
+  "id": "rose_tico",
+  "appear_at": "ep8",
+  "states": [
+    {
+      "from": "ep8",
+      "name": {
+        "ja": "ローズ・ティコ",
+        "en": "Rose Tico"
+      },
+      "status": "alive",
+      "rank": "member",
+      "summary": {
+        "ja": "レジスタンスの整備士。フィンと作戦に参加し、クレイトでは彼の特攻を止める。",
+        "en": "The Resistance mechanic joins Finn on a mission and stops his attempt at a suicide run on Crait."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Rose_Tico",
+            "en": "https://starwars.fandom.com/wiki/Rose_Tico"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/スター・ウォーズ/最後のジェダイ",
+            "en": "https://ja.wikipedia.org/wiki/スター・ウォーズ/最後のジェダイ"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep9",
+      "summary": {
+        "ja": "レジスタンスに残り、エクセゴルでの戦闘に参加する。",
+        "en": "She remains with the Resistance and takes part in the Battle of Exegol."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "loves",
+      "target": "finn",
+      "from": "ep8",
+      "to": "ep8",
+      "reveal_at": "ep8"
+    }
+  ]
+}

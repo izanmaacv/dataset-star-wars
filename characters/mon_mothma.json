@@ -1,0 +1,55 @@
+{
+  "id": "mon_mothma",
+  "appear_at": "ep6",
+  "states": [
+    {
+      "from": "ep6",
+      "name": {
+        "ja": "モン・モスマ",
+        "en": "Mon Mothma"
+      },
+      "status": "alive",
+      "rank": "head",
+      "summary": {
+        "ja": "反乱同盟軍の指導者。第2デス・スターについて説明し、エンドア作戦を伝える。",
+        "en": "The Rebel leader briefs the Alliance on the second Death Star before the Battle of Endor."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Mon_Mothma",
+            "en": "https://starwars.fandom.com/wiki/Mon_Mothma"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧",
+            "en": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "gial_ackbar",
+      "from": "ep6",
+      "to": "ep6"
+    },
+    {
+      "type": "ally",
+      "target": "leia_organa",
+      "from": "ep6",
+      "to": "ep6"
+    }
+  ]
+}

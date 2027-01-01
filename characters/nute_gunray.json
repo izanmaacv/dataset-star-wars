@@ -1,0 +1,57 @@
+{
+  "id": "nute_gunray",
+  "appear_at": "ep1",
+  "states": [
+    {
+      "from": "ep1",
+      "name": {
+        "ja": "ヌート・ガンレイ",
+        "en": "Nute Gunray"
+      },
+      "status": "alive",
+      "rank": "head",
+      "summary": {
+        "ja": "通商連合の総督としてナブーの封鎖と侵攻を進めたが、アミダラに捕らえられた。",
+        "en": "As Trade Federation viceroy, he blockaded and invaded Naboo but was captured by Amidala."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Nute_Gunray",
+            "en": "https://starwars.fandom.com/wiki/Nute_Gunray"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧",
+            "en": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep2",
+      "summary": {
+        "ja": "通商連合を分離主義勢力に加え、アミダラの暗殺を求めた。",
+        "en": "He backed the Separatists on behalf of the Trade Federation and sought Amidala's assassination."
+      }
+    },
+    {
+      "from": "ep3",
+      "status": "dead",
+      "summary": {
+        "ja": "ムスタファーに集められた分離主義勢力の幹部の一人として、ベイダーに殺された。",
+        "en": "Vader killed him on Mustafar, where the Separatist leaders had gathered."
+      }
+    }
+  ],
+  "relations": []
+}

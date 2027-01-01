@@ -1,0 +1,81 @@
+{
+  "id": "finn",
+  "appear_at": "ep7",
+  "states": [
+    {
+      "from": "ep7",
+      "name": {
+        "ja": "フィン",
+        "en": "Finn"
+      },
+      "status": "alive",
+      "rank": "member",
+      "summary": {
+        "ja": "FN-2187と呼ばれていた兵士。ファースト・オーダーを見限り、救出したポーからフィンの名をもらう。",
+        "en": "The stormtrooper once called FN-2187 defects from the First Order. Poe, whom he rescues, names him Finn."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Finn",
+            "en": "https://starwars.fandom.com/wiki/Finn"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/フィン_(スター・ウォーズ)",
+            "en": "https://ja.wikipedia.org/wiki/フィン_(スター・ウォーズ)"
+          }
+        }
+      ],
+      "aliases": {
+        "ja": [
+          "FN-2187"
+        ],
+        "en": [
+          "FN-2187"
+        ]
+      }
+    },
+    {
+      "from": "ep8",
+      "summary": {
+        "ja": "ローズと敵の追跡装置を止める任務に出る。のちにクレイトでレジスタンスの防衛に加わる。",
+        "en": "He joins Rose on a mission to disable the enemy's tracking device and later helps defend the base on Crait."
+      }
+    },
+    {
+      "from": "ep9",
+      "summary": {
+        "ja": "ポーとレジスタンスを率いる。エクセゴルで敵艦隊の発進を止める地上部隊を指揮する。",
+        "en": "He leads the Resistance with Poe and commands the ground team that helps stop the fleet from leaving Exegol."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "friend",
+      "target": "poe_dameron",
+      "from": "ep7"
+    },
+    {
+      "type": "ally",
+      "target": "rose_tico",
+      "from": "ep8"
+    },
+    {
+      "type": "hostile",
+      "target": "kylo_ren",
+      "from": "ep7",
+      "to": "ep7"
+    }
+  ]
+}

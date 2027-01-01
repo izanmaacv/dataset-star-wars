@@ -1,0 +1,68 @@
+{
+  "id": "cody",
+  "appear_at": "ep3",
+  "states": [
+    {
+      "from": "ep3",
+      "name": {
+        "ja": "コーディ",
+        "en": "Cody"
+      },
+      "status": "alive",
+      "rank": "officer",
+      "summary": {
+        "ja": "ウータパウでオビ＝ワンの部隊を指揮したクローン兵。オーダー66を受け、オビ＝ワンへの砲撃を命じた。",
+        "en": "A clone commander who fought alongside Obi-Wan on Utapau, then ordered his troops to fire on him under Order 66."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/CC-2224",
+            "en": "https://starwars.fandom.com/wiki/CC-2224"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/スター・ウォーズ_エピソード3/シスの復讐",
+            "en": "https://ja.wikipedia.org/wiki/スター・ウォーズ_エピソード3/シスの復讐"
+          }
+        }
+      ],
+      "title": {
+        "ja": "コマンダー・コーディ",
+        "en": "Commander Cody"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "obi_wan_kenobi",
+      "from": "ep3",
+      "reveal_at": "ep3",
+      "label": {
+        "ja": "ウータパウでの指揮系統",
+        "en": "Under his command on Utapau"
+      }
+    },
+    {
+      "type": "hostile",
+      "target": "obi_wan_kenobi",
+      "from": "ep3",
+      "to": "ep3",
+      "reveal_at": "ep3",
+      "label": {
+        "ja": "オーダー66で敵対",
+        "en": "Turned against him under Order 66"
+      }
+    }
+  ]
+}

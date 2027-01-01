@@ -1,0 +1,78 @@
+{
+  "id": "mace_windu",
+  "appear_at": "ep1",
+  "states": [
+    {
+      "from": "ep1",
+      "name": {
+        "ja": "メイス・ウィンドゥ",
+        "en": "Mace Windu"
+      },
+      "status": "alive",
+      "rank": "master",
+      "summary": {
+        "ja": "かつてジェダイ評議会で幼いアナキンを審査し、その時点での訓練に反対した。",
+        "en": "A Jedi Council member who examined young Anakin and initially opposed training him."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Mace_Windu",
+            "en": "https://starwars.fandom.com/wiki/Mace_Windu"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/メイス・ウィンドゥ",
+            "en": "https://ja.wikipedia.org/wiki/メイス・ウィンドゥ"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep2",
+      "summary": {
+        "ja": "ジオノーシスでジェダイの救援部隊を率い、ジャンゴ・フェットを倒した。",
+        "en": "He led the Jedi rescue force on Geonosis and killed Jango Fett."
+      }
+    },
+    {
+      "from": "ep3",
+      "status": "dead",
+      "summary": {
+        "ja": "シディアスの正体を知って拘束に向かったが、アナキンに阻まれ、シディアスに倒された。",
+        "en": "He confronted Sidious after learning his identity, but Anakin intervened and Sidious killed him."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "jango_fett",
+      "from": "ep2",
+      "reveal_at": "ep2",
+      "label": {
+        "ja": "ジオノーシスで対決",
+        "en": "Duel on Geonosis"
+      }
+    },
+    {
+      "type": "hostile",
+      "target": "emperor",
+      "from": "ep3",
+      "reveal_at": "ep3",
+      "label": {
+        "ja": "議長執務室で対決",
+        "en": "Confrontation in the Chancellor's office"
+      }
+    }
+  ]
+}

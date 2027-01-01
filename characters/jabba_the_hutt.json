@@ -1,0 +1,49 @@
+{
+  "id": "jabba_the_hutt",
+  "appear_at": "ep6",
+  "states": [
+    {
+      "from": "ep6",
+      "name": {
+        "ja": "ジャバ・ザ・ハット",
+        "en": "Jabba the Hutt"
+      },
+      "status": "dead",
+      "rank": "head",
+      "summary": {
+        "ja": "ハンを捕らえた犯罪組織の首領。処刑を試みるが、レイアに倒される。",
+        "en": "The crime lord holds Han captive and attempts to execute the rescuers, but Leia kills him."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Jabba_Desilijic_Tiure",
+            "en": "https://starwars.fandom.com/wiki/Jabba_Desilijic_Tiure"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/ジャバ・ザ・ハット",
+            "en": "https://ja.wikipedia.org/wiki/ジャバ・ザ・ハット"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep1",
+      "summary": {
+        "ja": "過去のモス・エスパのポッドレースで、観客の前に姿を見せた。",
+        "en": "He presides over the Mos Espa podrace shown in the prequel."
+      }
+    }
+  ],
+  "relations": []
+}

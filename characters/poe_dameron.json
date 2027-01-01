@@ -1,0 +1,86 @@
+{
+  "id": "poe_dameron",
+  "appear_at": "ep7",
+  "states": [
+    {
+      "from": "ep7",
+      "name": {
+        "ja": "ポー・ダメロン",
+        "en": "Poe Dameron"
+      },
+      "status": "alive",
+      "rank": "officer",
+      "summary": {
+        "ja": "レジスタンスのパイロット。ルークの地図を探す任務に就き、スターキラー基地への攻撃を指揮する。",
+        "en": "The Resistance pilot searches for a map to Luke and leads the attack on Starkiller Base."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Poe_Dameron",
+            "en": "https://starwars.fandom.com/wiki/Poe_Dameron"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/ポー・ダメロン",
+            "en": "https://ja.wikipedia.org/wiki/ポー・ダメロン"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep8",
+      "summary": {
+        "ja": "レイアの命令に背いて降格される。ホルドに反発するが、クレイトでは生き残ることを優先する。",
+        "en": "Demoted after disobeying Leia, he rebels against Holdo but later puts survival first on Crait."
+      }
+    },
+    {
+      "from": "ep9",
+      "summary": {
+        "ja": "レイアの死後に指揮を継ぎ、フィンとともにエクセゴルで艦隊を率いる。",
+        "en": "He succeeds Leia in command and leads the fleet at Exegol with Finn's help."
+      },
+      "rank": "head"
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "kylo_ren",
+      "from": "ep7",
+      "to": "ep7"
+    },
+    {
+      "type": "serves",
+      "target": "leia_organa",
+      "from": "ep7",
+      "to": "ep8"
+    },
+    {
+      "type": "hostile",
+      "target": "amilyn_holdo",
+      "from": "ep8",
+      "to": "ep8",
+      "label": {
+        "ja": "指揮をめぐり対立",
+        "en": "Clash over command"
+      }
+    },
+    {
+      "type": "succeeds",
+      "target": "leia_organa",
+      "from": "ep9",
+      "reveal_at": "ep9"
+    }
+  ]
+}

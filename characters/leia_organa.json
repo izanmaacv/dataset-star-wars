@@ -1,0 +1,140 @@
+{
+  "id": "leia_organa",
+  "appear_at": "ep4",
+  "states": [
+    {
+      "from": "ep4",
+      "name": {
+        "ja": "レイア・オーガナ",
+        "en": "Leia Organa"
+      },
+      "status": "alive",
+      "rank": "officer",
+      "summary": {
+        "ja": "オルデランの王女。帝国に捕らわれる前に、デス・スターの設計図をR2-D2に託す。",
+        "en": "The princess of Alderaan entrusts the Death Star plans to R2-D2 before the Empire takes her prisoner."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Leia_Organa",
+            "en": "https://starwars.fandom.com/wiki/Leia_Organa"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/レイア・オーガナ",
+            "en": "https://ja.wikipedia.org/wiki/レイア・オーガナ"
+          }
+        }
+      ],
+      "title": {
+        "ja": "レイア姫",
+        "en": "Princess Leia"
+      }
+    },
+    {
+      "from": "ep5",
+      "summary": {
+        "ja": "ホスからの撤退に立ち会う。ハンへの思いを伝えるが、彼はベスピンで連れ去られる。",
+        "en": "She coordinates the Hoth evacuation and tells Han she loves him before he is taken away from Bespin."
+      }
+    },
+    {
+      "from": "ep6",
+      "summary": {
+        "ja": "ハンの救出に加わり、エンドアではイウォークと出会う。ルークの双子の妹で、ベイダーの娘だと知る。",
+        "en": "She helps rescue Han, meets the Ewoks on Endor and learns that Luke is her twin and Vader her father."
+      }
+    },
+    {
+      "from": "ep3",
+      "summary": {
+        "ja": "生みの母はパドメ。赤ん坊のとき、ベイル・オーガナに引き取られたことが明かされる。",
+        "en": "The film shows that Padmé gave birth to her and that Bail Organa adopted her as a baby."
+      }
+    },
+    {
+      "from": "ep7",
+      "summary": {
+        "ja": "ファースト・オーダーに対抗するレジスタンスの将軍。ハンとの息子ベンはカイロ・レンを名乗る。",
+        "en": "She leads the Resistance against the First Order. Her son with Han, Ben, has taken the name Kylo Ren."
+      },
+      "rank": "head",
+      "title": {
+        "ja": "レイア将軍",
+        "en": "General Leia"
+      }
+    },
+    {
+      "from": "ep8",
+      "summary": {
+        "ja": "襲撃を生き延び、指揮に復帰する。クレイトから残った仲間と脱出する。",
+        "en": "She survives an attack, resumes command and escapes Crait with the remaining Resistance."
+      }
+    },
+    {
+      "from": "ep9",
+      "status": "dead",
+      "summary": {
+        "ja": "レイの修行を導く。フォースで息子ベンに呼びかけ、力を使い果たして亡くなる。",
+        "en": "She trains Rey and spends the last of her strength reaching out to her son through the Force."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "child_of",
+      "target": "darth_vader",
+      "from": "ep6",
+      "reveal_at": "ep6",
+      "kind": "biological"
+    },
+    {
+      "type": "child_of",
+      "target": "padme_amidala",
+      "from": "ep3",
+      "reveal_at": "ep3",
+      "kind": "biological"
+    },
+    {
+      "type": "child_of",
+      "target": "bail_organa",
+      "from": "ep3",
+      "reveal_at": "ep3",
+      "kind": "adoptive"
+    },
+    {
+      "type": "ally",
+      "target": "obi_wan_kenobi",
+      "from": "ep4",
+      "to": "ep4"
+    },
+    {
+      "type": "lover",
+      "target": "han_solo",
+      "from": "ep5",
+      "to": "ep6"
+    },
+    {
+      "type": "ally",
+      "target": "wicket_warrick",
+      "from": "ep6",
+      "to": "ep6"
+    },
+    {
+      "type": "hostile",
+      "target": "jabba_the_hutt",
+      "from": "ep6",
+      "to": "ep6"
+    }
+  ]
+}

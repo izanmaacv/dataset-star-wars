@@ -1,0 +1,42 @@
+{
+  "id": "cliegg_lars",
+  "appear_at": "ep2",
+  "states": [
+    {
+      "from": "ep2",
+      "name": {
+        "ja": "クリーグ・ラーズ",
+        "en": "Cliegg Lars"
+      },
+      "status": "alive",
+      "rank": "civilian",
+      "summary": {
+        "ja": "オーウェンの父で水分農場を営んでいた。シミをワトーから買い受け、解放したのち結婚した。",
+        "en": "Owen's father farmed moisture on Tatooine. He bought Shmi from Watto, freed her and married her."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Cliegg_Lars",
+            "en": "https://starwars.fandom.com/wiki/Cliegg_Lars"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧",
+            "en": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

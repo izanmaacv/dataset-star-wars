@@ -1,0 +1,53 @@
+{
+  "id": "greedo",
+  "appear_at": "ep4",
+  "states": [
+    {
+      "from": "ep4",
+      "name": {
+        "ja": "グリード",
+        "en": "Greedo"
+      },
+      "status": "dead",
+      "rank": "civilian",
+      "summary": {
+        "ja": "モス・アイズリーの酒場でハンを追い詰めるが、返り討ちに遭う賞金稼ぎ。",
+        "en": "A bounty hunter who corners Han in the Mos Eisley cantina but is killed in the encounter."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Greedo",
+            "en": "https://starwars.fandom.com/wiki/Greedo"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/グリード",
+            "en": "https://ja.wikipedia.org/wiki/グリード"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "jabba_the_hutt",
+      "from": "ep6",
+      "reveal_at": "ep6",
+      "label": {
+        "ja": "かつての依頼主",
+        "en": "Former employer"
+      }
+    }
+  ]
+}

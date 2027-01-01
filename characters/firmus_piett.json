@@ -1,0 +1,61 @@
+{
+  "id": "firmus_piett",
+  "appear_at": "ep5",
+  "states": [
+    {
+      "from": "ep5",
+      "name": {
+        "ja": "ファーマス・ピエット",
+        "en": "Firmus Piett"
+      },
+      "status": "alive",
+      "rank": "officer",
+      "summary": {
+        "ja": "先任者に代わり提督に昇格し、ベイダーの艦隊で反乱軍を追う。",
+        "en": "Promoted to admiral in place of his predecessor, he helps Vader's fleet pursue the Rebels."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Firmus_Piett",
+            "en": "https://starwars.fandom.com/wiki/Firmus_Piett"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧",
+            "en": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧"
+          }
+        }
+      ],
+      "title": {
+        "ja": "ピエット提督",
+        "en": "Admiral Piett"
+      }
+    },
+    {
+      "from": "ep6",
+      "status": "dead",
+      "summary": {
+        "ja": "エンドア戦中、旗艦エグゼキューターが第2デス・スターに衝突して死亡する。",
+        "en": "He dies when the flagship Executor crashes into the second Death Star at Endor."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "darth_vader",
+      "from": "ep5",
+      "to": "ep6"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "maz_kanata",
+  "appear_at": "ep7",
+  "states": [
+    {
+      "from": "ep7",
+      "name": {
+        "ja": "マズ・カナタ",
+        "en": "Maz Kanata"
+      },
+      "status": "alive",
+      "rank": "civilian",
+      "summary": {
+        "ja": "タコダナで酒場を営むハンの旧知。保管していたライトセーバーを巡り、レイやフィンを導く。",
+        "en": "Han's old acquaintance runs a cantina on Takodana and guides Rey and Finn after Rey finds the lightsaber kept there."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Maz_Kanata",
+            "en": "https://starwars.fandom.com/wiki/Maz_Kanata"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧",
+            "en": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep8",
+      "summary": {
+        "ja": "追跡装置の解除に必要な技術を持つ人物を探すため、フィンたちにカント・バイトへ行くよう助言する。",
+        "en": "She advises Finn's team to look for a codebreaker in Canto Bight."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "friend",
+      "target": "han_solo",
+      "from": "ep7"
+    },
+    {
+      "type": "ally",
+      "target": "finn",
+      "from": "ep8",
+      "to": "ep8"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "jango_fett",
+  "appear_at": "ep2",
+  "states": [
+    {
+      "from": "ep2",
+      "name": {
+        "ja": "ジャンゴ・フェット",
+        "en": "Jango Fett"
+      },
+      "status": "dead",
+      "rank": "civilian",
+      "summary": {
+        "ja": "共和国のクローン兵の原型となった賞金稼ぎ。ボバを息子として育て、ジオノーシスでウィンドゥに倒された。",
+        "en": "The bounty hunter was the template for the Republic's clone soldiers and raised Boba as his son. Windu killed him on Geonosis."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Jango_Fett",
+            "en": "https://starwars.fandom.com/wiki/Jango_Fett"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/ジャンゴ・フェット",
+            "en": "https://ja.wikipedia.org/wiki/ジャンゴ・フェット"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "count_dooku",
+      "from": "ep2",
+      "reveal_at": "ep2",
+      "label": {
+        "ja": "ジオノーシスで協力",
+        "en": "Allies on Geonosis"
+      }
+    }
+  ]
+}

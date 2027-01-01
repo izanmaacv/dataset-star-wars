@@ -1,0 +1,72 @@
+{
+  "id": "separatists",
+  "category": "faction",
+  "appear_at": "ep2",
+  "color": "#7e22ce",
+  "states": [
+    {
+      "from": "ep2",
+      "name": {
+        "ja": "分離主義勢力",
+        "en": "Separatists"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "共和国からの分離を求めた勢力。ドゥークーのもとでドロイド軍を集めた。",
+        "en": "Under Dooku, the separatist movement assembled a droid army to break away from the Republic."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "スター・ウォーズ公式データバンク（英語）",
+            "en": "Official Star Wars Databank"
+          },
+          "url": {
+            "ja": "https://www.starwars.com/databank/confederacy-of-independent-systems",
+            "en": "https://www.starwars.com/databank/confederacy-of-independent-systems"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep3",
+      "status": "dissolved",
+      "summary": {
+        "ja": "ドゥークーとグリーヴァスを失い、ムスタファーに集められた指導者たちもベイダーに殺された。",
+        "en": "The Separatists lost Dooku and Grievous. Vader killed the remaining leaders on Mustafar."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "count_dooku",
+      "from": "ep2",
+      "reveal_at": "ep2",
+      "primary": true,
+      "role": {
+        "ja": "分離主義勢力の指導者",
+        "en": "Separatist leader"
+      }
+    },
+    {
+      "id": "nute_gunray",
+      "from": "ep2",
+      "reveal_at": "ep2",
+      "role": {
+        "ja": "通商連合総督",
+        "en": "Trade Federation viceroy"
+      }
+    },
+    {
+      "id": "general_grievous",
+      "from": "ep3",
+      "reveal_at": "ep3",
+      "role": {
+        "ja": "ドロイド軍の将軍",
+        "en": "Droid army general"
+      }
+    }
+  ],
+  "relations": []
+}

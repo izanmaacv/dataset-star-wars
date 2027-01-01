@@ -1,0 +1,46 @@
+{
+  "id": "amilyn_holdo",
+  "appear_at": "ep8",
+  "states": [
+    {
+      "from": "ep8",
+      "name": {
+        "ja": "アミリン・ホルド",
+        "en": "Amilyn Holdo"
+      },
+      "status": "dead",
+      "rank": "officer",
+      "summary": {
+        "ja": "レイアに代わって艦隊を指揮した副提督。仲間を逃がし、敵旗艦に突入して命を落とす。",
+        "en": "The vice admiral takes command in Leia's place and dies ramming the enemy flagship to cover the evacuation."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Amilyn_Holdo",
+            "en": "https://starwars.fandom.com/wiki/Amilyn_Holdo"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧",
+            "en": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧"
+          }
+        }
+      ],
+      "title": {
+        "ja": "ホルド副提督",
+        "en": "Vice Admiral Holdo"
+      }
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,99 @@
+{
+  "id": "galactic_republic",
+  "category": "faction",
+  "appear_at": "ep1",
+  "color": "#047857",
+  "states": [
+    {
+      "from": "ep1",
+      "name": {
+        "ja": "銀河共和国",
+        "en": "Galactic Republic"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "帝国より前の政体。元老院はナブー侵攻への対応をめぐって揺れた。",
+        "en": "The pre-Imperial government whose Senate struggled to respond to the invasion of Naboo."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "スター・ウォーズ公式データバンク（英語）",
+            "en": "Official Star Wars Databank"
+          },
+          "url": {
+            "ja": "https://www.starwars.com/databank/galactic-republic",
+            "en": "https://www.starwars.com/databank/galactic-republic"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep2",
+      "summary": {
+        "ja": "分離主義勢力に対抗するためクローン軍が投入され、クローン大戦が始まった。",
+        "en": "The Republic deployed its clone army against the Separatists at the start of the Clone Wars."
+      }
+    },
+    {
+      "from": "ep3",
+      "status": "dissolved",
+      "summary": {
+        "ja": "パルパティーンが銀河帝国の成立を宣言し、共和国に取って代わった。",
+        "en": "The Republic ended when Palpatine declared the formation of the Galactic Empire."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "padme_amidala",
+      "from": "ep1",
+      "reveal_at": "ep1",
+      "role": {
+        "ja": "ナブーの代表",
+        "en": "Representative of Naboo"
+      }
+    },
+    {
+      "id": "jar_jar_binks",
+      "from": "ep2",
+      "reveal_at": "ep2",
+      "role": {
+        "ja": "元老院代表",
+        "en": "Senate representative"
+      }
+    },
+    {
+      "id": "bail_organa",
+      "from": "ep2",
+      "reveal_at": "ep2",
+      "role": {
+        "ja": "元老院議員",
+        "en": "Senator"
+      }
+    },
+    {
+      "id": "emperor",
+      "from": "ep3",
+      "reveal_at": "ep3",
+      "role": {
+        "ja": "かつての最高議長",
+        "en": "Former Supreme Chancellor"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "at_war",
+      "target": "separatists",
+      "from": "ep2",
+      "reveal_at": "ep2",
+      "to": "ep3",
+      "label": {
+        "ja": "クローン大戦",
+        "en": "Clone Wars"
+      }
+    }
+  ]
+}

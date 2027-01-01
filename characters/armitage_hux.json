@@ -1,0 +1,67 @@
+{
+  "id": "armitage_hux",
+  "appear_at": "ep7",
+  "states": [
+    {
+      "from": "ep7",
+      "name": {
+        "ja": "アーミテイジ・ハックス",
+        "en": "Armitage Hux"
+      },
+      "status": "alive",
+      "rank": "officer",
+      "summary": {
+        "ja": "ファースト・オーダーの将軍。スターキラー基地を指揮し、新共和国の首都星系を攻撃する。",
+        "en": "The First Order general commands Starkiller Base and strikes the New Republic's capital system."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Armitage_Hux",
+            "en": "https://starwars.fandom.com/wiki/Armitage_Hux"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧",
+            "en": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧"
+          }
+        }
+      ],
+      "title": {
+        "ja": "ハックス将軍",
+        "en": "General Hux"
+      }
+    },
+    {
+      "from": "ep9",
+      "status": "dead",
+      "summary": {
+        "ja": "レンを失脚させようとレジスタンスに情報を流す。裏切りを見破られ、プライド将軍に殺される。",
+        "en": "He leaks information to undermine Ren. General Pryde discovers his betrayal and kills him."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "snoke",
+      "from": "ep7",
+      "to": "ep7"
+    },
+    {
+      "type": "serves",
+      "target": "kylo_ren",
+      "from": "ep8",
+      "to": "ep8"
+    }
+  ]
+}

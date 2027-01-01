@@ -1,0 +1,53 @@
+{
+  "id": "darth_maul",
+  "appear_at": "ep1",
+  "states": [
+    {
+      "from": "ep1",
+      "name": {
+        "ja": "ダース・モール",
+        "en": "Darth Maul"
+      },
+      "status": "unknown",
+      "rank": "member",
+      "summary": {
+        "ja": "クワイ＝ガンを倒したシスの戦士。ナブーでオビ＝ワンに斬られ、深い穴に落ちた。",
+        "en": "The Sith warrior killed Qui-Gon on Naboo. Obi-Wan cut him down and he fell into a shaft."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Maul",
+            "en": "https://starwars.fandom.com/wiki/Maul"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/ダース・モール",
+            "en": "https://ja.wikipedia.org/wiki/ダース・モール"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "disciple_of",
+      "target": "emperor",
+      "from": "ep3",
+      "reveal_at": "ep3",
+      "label": {
+        "ja": "かつてのシスの師弟",
+        "en": "Former Sith apprenticeship"
+      }
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "galactic_empire",
+  "category": "faction",
+  "appear_at": "ep4",
+  "color": "#4b5563",
+  "states": [
+    {
+      "from": "ep4",
+      "name": {
+        "ja": "銀河帝国",
+        "en": "Galactic Empire"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "銀河を支配する政権。デス・スターを建造し、反乱同盟軍を追う。",
+        "en": "The ruling power of the galaxy builds the Death Star and pursues the Rebel Alliance."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "スター・ウォーズ公式データバンク（英語）",
+            "en": "Official Star Wars Databank"
+          },
+          "url": {
+            "ja": "https://www.starwars.com/databank/galactic-empire",
+            "en": "https://www.starwars.com/databank/galactic-empire"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep6",
+      "summary": {
+        "ja": "皇帝と主力をエンドアの戦いで失う。",
+        "en": "The Empire loses its Emperor and the core of its forces at Endor."
+      }
+    },
+    {
+      "from": "ep3",
+      "summary": {
+        "ja": "共和国から帝国に変わった経緯と、初代デス・スターの建造が描かれる。",
+        "en": "The prequel shows how the Empire replaced the Republic and depicts construction of the first Death Star."
+      }
+    },
+    {
+      "from": "ep7",
+      "status": "dissolved",
+      "summary": {
+        "ja": "帝国の崩壊後、残党を母体にファースト・オーダーが台頭したと明かされる。",
+        "en": "After the Empire's fall, the First Order emerges from its remnants."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "darth_vader",
+      "from": "ep4",
+      "reveal_at": "ep4",
+      "to": "ep5",
+      "role": {
+        "ja": "帝国の執行官",
+        "en": "Imperial enforcer"
+      }
+    },
+    {
+      "id": "wilhuff_tarkin",
+      "from": "ep4",
+      "reveal_at": "ep4",
+      "role": {
+        "ja": "グランド・モフ",
+        "en": "Grand Moff"
+      }
+    },
+    {
+      "id": "emperor",
+      "from": "ep5",
+      "reveal_at": "ep5",
+      "role": {
+        "ja": "皇帝",
+        "en": "Emperor"
+      }
+    },
+    {
+      "id": "firmus_piett",
+      "from": "ep5",
+      "reveal_at": "ep5",
+      "role": {
+        "ja": "提督",
+        "en": "Admiral"
+      }
+    },
+    {
+      "id": "cody",
+      "from": "ep3",
+      "reveal_at": "ep3",
+      "role": {
+        "ja": "帝国成立時のクローン指揮官",
+        "en": "Clone commander at the Empire's founding"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "at_war",
+      "target": "rebel_alliance",
+      "from": "ep4",
+      "reveal_at": "ep4",
+      "to": "ep6"
+    },
+    {
+      "type": "hostile",
+      "target": "jedi_order",
+      "from": "ep3",
+      "reveal_at": "ep3",
+      "to": "ep3",
+      "label": {
+        "ja": "ジェダイ粛清",
+        "en": "Jedi purge"
+      }
+    }
+  ]
+}

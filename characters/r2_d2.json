@@ -1,0 +1,92 @@
+{
+  "id": "r2_d2",
+  "appear_at": "ep4",
+  "states": [
+    {
+      "from": "ep4",
+      "name": {
+        "ja": "R2-D2",
+        "en": "R2-D2"
+      },
+      "status": "alive",
+      "rank": "member",
+      "summary": {
+        "ja": "レイアから設計図を託され、助けを求めてオビ＝ワンを捜す小型ドロイド。",
+        "en": "The astromech carries Leia's plans and seeks Obi-Wan's help."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/R2-D2",
+            "en": "https://starwars.fandom.com/wiki/R2-D2"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/R2-D2",
+            "en": "https://ja.wikipedia.org/wiki/R2-D2"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep1",
+      "summary": {
+        "ja": "かつてナブー脱出の際に王室船を修理し、アミダラ一行を救った。",
+        "en": "He once saved Amidala's party by repairing the royal ship as it fled Naboo."
+      }
+    },
+    {
+      "from": "ep7",
+      "summary": {
+        "ja": "休眠状態から目を覚まし、BB-8の地図に欠けていた部分を示す。",
+        "en": "He wakes from low-power mode with the missing part of BB-8's map."
+      }
+    },
+    {
+      "from": "ep9",
+      "summary": {
+        "ja": "レイからエクセゴルへの経路を受信し、レジスタンス艦隊を導く手助けをする。",
+        "en": "He receives Rey's route to Exegol and helps guide the Resistance fleet."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "leia_organa",
+      "from": "ep4",
+      "to": "ep4"
+    },
+    {
+      "type": "ally",
+      "target": "luke_skywalker",
+      "from": "ep4",
+      "to": "ep6"
+    },
+    {
+      "type": "ally",
+      "target": "padme_amidala",
+      "from": "ep1",
+      "reveal_at": "ep1",
+      "label": {
+        "ja": "ナブー脱出を支援",
+        "en": "Helped the queen escape Naboo"
+      }
+    },
+    {
+      "type": "ally",
+      "target": "bb_8",
+      "from": "ep7",
+      "to": "ep7"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "snoke",
+  "appear_at": "ep7",
+  "states": [
+    {
+      "from": "ep7",
+      "name": {
+        "ja": "スノーク",
+        "en": "Snoke"
+      },
+      "status": "alive",
+      "rank": "head",
+      "summary": {
+        "ja": "ファースト・オーダーの最高指導者。レンを暗黒面へ導き、ハックスらを従える。",
+        "en": "The Supreme Leader of the First Order draws Ren toward the dark side and commands officers such as Hux."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Snoke",
+            "en": "https://starwars.fandom.com/wiki/Snoke"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/スノーク_(スター・ウォーズ)",
+            "en": "https://ja.wikipedia.org/wiki/スノーク_(スター・ウォーズ)"
+          }
+        }
+      ],
+      "title": {
+        "ja": "最高指導者",
+        "en": "Supreme Leader"
+      }
+    },
+    {
+      "from": "ep8",
+      "status": "dead",
+      "summary": {
+        "ja": "レイを捕らえたが、彼女を殺すよう命じたレンに斬られ、死亡する。",
+        "en": "He captures Rey but is killed by Ren after ordering him to kill her."
+      }
+    },
+    {
+      "from": "ep9",
+      "summary": {
+        "ja": "エクセゴルで、スノークの背後にパルパティーンがいたことが明かされる。",
+        "en": "On Exegol, Palpatine is revealed as the power behind Snoke."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "emperor",
+      "from": "ep9",
+      "reveal_at": "ep9",
+      "label": {
+        "ja": "背後の黒幕",
+        "en": "Controlled by"
+      }
+    }
+  ]
+}

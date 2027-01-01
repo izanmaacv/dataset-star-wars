@@ -1,0 +1,49 @@
+{
+  "id": "beru_lars",
+  "appear_at": "ep4",
+  "states": [
+    {
+      "from": "ep4",
+      "name": {
+        "ja": "ベルー・ラーズ",
+        "en": "Beru Lars"
+      },
+      "status": "dead",
+      "rank": "civilian",
+      "summary": {
+        "ja": "オーウェンとともにルークを育てた。帝国軍に農場を襲われ、命を落とす。",
+        "en": "She raised Luke with Owen and is killed when Imperial troops raid their farm."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Beru_Whitesun_Lars",
+            "en": "https://starwars.fandom.com/wiki/Beru_Whitesun_Lars"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧",
+            "en": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep3",
+      "summary": {
+        "ja": "赤ん坊のルークがラーズ家に引き取られたとき、彼を迎えた。",
+        "en": "The prequel shows her welcoming baby Luke to the Lars home."
+      }
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,116 @@
+{
+  "id": "sith",
+  "category": "faction",
+  "appear_at": "ep4",
+  "color": "#991b1b",
+  "states": [
+    {
+      "from": "ep4",
+      "name": {
+        "ja": "シス",
+        "en": "Sith"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "暗黒面を使うベイダーが属する勢力。",
+        "en": "The dark side order to which Vader belongs."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "スター・ウォーズ公式データバンク（英語）",
+            "en": "Official Star Wars Databank"
+          },
+          "url": {
+            "ja": "https://www.starwars.com/databank/sith",
+            "en": "https://www.starwars.com/databank/sith"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep6",
+      "status": "dissolved",
+      "summary": {
+        "ja": "暗黒面に仕えたベイダーは皇帝に背き、二人とも命を落とす。",
+        "en": "Vader turns against the Emperor, and both are killed."
+      }
+    },
+    {
+      "from": "ep1",
+      "summary": {
+        "ja": "共和国末期、滅びたと思われていたシスがダース・モールの登場で姿を現していた。",
+        "en": "The prequel shows the return of the Sith, long thought extinct, with the appearance of Darth Maul."
+      }
+    },
+    {
+      "from": "ep3",
+      "summary": {
+        "ja": "シス卿シディアスが共和国を帝国へ変え、アナキンを弟子ベイダーにした過程が明かされる。",
+        "en": "The film reveals how the Sith Lord Sidious turned the Republic into the Empire and took Anakin as his apprentice Vader."
+      }
+    },
+    {
+      "from": "ep9",
+      "summary": {
+        "ja": "シディアスはエクセゴルで戻ってくるが、レイに敗れる。",
+        "en": "Sidious returns on Exegol but is defeated by Rey."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "darth_vader",
+      "from": "ep4",
+      "reveal_at": "ep4",
+      "to": "ep5",
+      "primary": true,
+      "role": {
+        "ja": "シスの戦士",
+        "en": "Sith warrior"
+      }
+    },
+    {
+      "id": "emperor",
+      "from": "ep6",
+      "reveal_at": "ep6",
+      "primary": true,
+      "role": {
+        "ja": "暗黒面の師",
+        "en": "Dark side master"
+      }
+    },
+    {
+      "id": "darth_maul",
+      "from": "ep1",
+      "reveal_at": "ep1",
+      "role": {
+        "ja": "かつてのシスの弟子",
+        "en": "Former Sith apprentice"
+      }
+    },
+    {
+      "id": "count_dooku",
+      "from": "ep2",
+      "reveal_at": "ep2",
+      "role": {
+        "ja": "シスの弟子",
+        "en": "Sith apprentice"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "jedi_order",
+      "from": "ep1",
+      "reveal_at": "ep1",
+      "to": "ep3",
+      "label": {
+        "ja": "共和国末期の対立",
+        "en": "Rivals during the Republic's final years"
+      }
+    }
+  ]
+}

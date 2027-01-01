@@ -1,0 +1,71 @@
+{
+  "id": "shmi_skywalker",
+  "appear_at": "ep1",
+  "states": [
+    {
+      "from": "ep1",
+      "name": {
+        "ja": "シミ・スカイウォーカー",
+        "en": "Shmi Skywalker"
+      },
+      "status": "alive",
+      "rank": "civilian",
+      "summary": {
+        "ja": "アナキンの母。タトゥイーンで息子とともに奴隷として暮らし、自由になった息子を送り出した。",
+        "en": "Anakin's mother. Enslaved on Tatooine with her son, she saw him off after he won his freedom."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Shmi_Skywalker_Lars",
+            "en": "https://starwars.fandom.com/wiki/Shmi_Skywalker_Lars"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/シミ・スカイウォーカー",
+            "en": "https://ja.wikipedia.org/wiki/シミ・スカイウォーカー"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep2",
+      "status": "dead",
+      "summary": {
+        "ja": "クリーグ・ラーズに解放されて結婚した。タスケン・レイダーにさらわれ、駆けつけた息子の腕の中で亡くなった。",
+        "en": "She was freed by Cliegg Lars and married him. Tusken Raiders abducted her, and she died in her son's arms."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "spouse",
+      "target": "cliegg_lars",
+      "from": "ep2",
+      "reveal_at": "ep2",
+      "label": {
+        "ja": "かつての夫婦",
+        "en": "Historical marriage"
+      }
+    },
+    {
+      "type": "serves",
+      "target": "watto",
+      "from": "ep1",
+      "reveal_at": "ep1",
+      "label": {
+        "ja": "かつての奴隷と主人",
+        "en": "Formerly enslaved by"
+      }
+    }
+  ]
+}

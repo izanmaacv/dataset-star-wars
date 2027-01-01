@@ -1,0 +1,49 @@
+{
+  "id": "watto",
+  "appear_at": "ep1",
+  "states": [
+    {
+      "from": "ep1",
+      "name": {
+        "ja": "ワトー",
+        "en": "Watto"
+      },
+      "status": "alive",
+      "rank": "civilian",
+      "summary": {
+        "ja": "モス・エスパの中古部品商。ポッドレースの賭けで負け、奴隷だったアナキンを手放した。",
+        "en": "A parts dealer in Mos Espa who lost his claim on the enslaved Anakin in a podrace wager."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Watto",
+            "en": "https://starwars.fandom.com/wiki/Watto"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧",
+            "en": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep2",
+      "summary": {
+        "ja": "かつてシミをクリーグ・ラーズに売っていた。母を探すアナキンにそのことを伝えた。",
+        "en": "He told Anakin, who was looking for his mother, that he had sold Shmi to Cliegg Lars."
+      }
+    }
+  ],
+  "relations": []
+}

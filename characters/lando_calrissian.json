@@ -1,0 +1,76 @@
+{
+  "id": "lando_calrissian",
+  "appear_at": "ep5",
+  "states": [
+    {
+      "from": "ep5",
+      "name": {
+        "ja": "ランド・カルリジアン",
+        "en": "Lando Calrissian"
+      },
+      "status": "alive",
+      "rank": "head",
+      "summary": {
+        "ja": "クラウド・シティの統治者でハンの旧友。帝国に従わされるが、レイアたちを逃がす。",
+        "en": "Cloud City's administrator and Han's old friend. Forced to cooperate with the Empire, he helps Leia and the others escape."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Lando_Calrissian",
+            "en": "https://starwars.fandom.com/wiki/Lando_Calrissian"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/ランド・カルリジアン",
+            "en": "https://ja.wikipedia.org/wiki/ランド・カルリジアン"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep6",
+      "summary": {
+        "ja": "反乱軍の将軍として、ファルコンで第2デス・スターへの攻撃を指揮する。",
+        "en": "As a Rebel general, he leads the assault on the second Death Star in the Falcon."
+      },
+      "rank": "officer"
+    },
+    {
+      "from": "ep9",
+      "summary": {
+        "ja": "パサーナでレイたちを助け、エクセゴルの戦いでは各地から援軍を集める。",
+        "en": "He helps Rey's group on Pasaana and rallies reinforcements for the battle at Exegol."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "darth_vader",
+      "from": "ep5",
+      "to": "ep5"
+    },
+    {
+      "type": "ally",
+      "target": "gial_ackbar",
+      "from": "ep6",
+      "to": "ep6"
+    },
+    {
+      "type": "ally",
+      "target": "poe_dameron",
+      "from": "ep9",
+      "to": "ep9"
+    }
+  ]
+}

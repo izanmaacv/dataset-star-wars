@@ -1,0 +1,61 @@
+{
+  "id": "gial_ackbar",
+  "appear_at": "ep6",
+  "states": [
+    {
+      "from": "ep6",
+      "name": {
+        "ja": "ギアル・アクバー",
+        "en": "Gial Ackbar"
+      },
+      "status": "alive",
+      "rank": "officer",
+      "summary": {
+        "ja": "エンドアで反乱軍艦隊を指揮するモン・カラマリの提督。",
+        "en": "A Mon Calamari admiral who commands the Rebel fleet at Endor."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Gial_Ackbar",
+            "en": "https://starwars.fandom.com/wiki/Gial_Ackbar"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/アクバー提督",
+            "en": "https://ja.wikipedia.org/wiki/アクバー提督"
+          }
+        }
+      ],
+      "title": {
+        "ja": "アクバー提督",
+        "en": "Admiral Ackbar"
+      }
+    },
+    {
+      "from": "ep7",
+      "summary": {
+        "ja": "レジスタンスの司令部で、スターキラー基地攻略の協議に加わる。",
+        "en": "He joins discussions at Resistance headquarters on how to attack Starkiller Base."
+      }
+    },
+    {
+      "from": "ep8",
+      "status": "dead",
+      "summary": {
+        "ja": "ファースト・オーダーの攻撃がレジスタンス旗艦の艦橋を直撃し、死亡する。",
+        "en": "He is killed when the First Order attacks the bridge of the Resistance flagship."
+      }
+    }
+  ],
+  "relations": []
+}

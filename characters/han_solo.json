@@ -1,0 +1,107 @@
+{
+  "id": "han_solo",
+  "appear_at": "ep4",
+  "states": [
+    {
+      "from": "ep4",
+      "name": {
+        "ja": "ハン・ソロ",
+        "en": "Han Solo"
+      },
+      "status": "alive",
+      "rank": "civilian",
+      "summary": {
+        "ja": "密輸船ミレニアム・ファルコンの船長。仲間を救うため、反乱軍の戦いに戻ってくる。",
+        "en": "The smuggler captains the Millennium Falcon and returns to help the Rebels when his friends are in danger."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Han_Solo",
+            "en": "https://starwars.fandom.com/wiki/Han_Solo"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/ハン・ソロ",
+            "en": "https://ja.wikipedia.org/wiki/ハン・ソロ"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep5",
+      "summary": {
+        "ja": "仲間とホスから逃れ、旧友ランドを頼る。ベイダーに冷凍され、ボバ・フェットに連れ去られる。",
+        "en": "He turns to his old friend Lando after fleeing Hoth. Vader freezes him in carbonite and hands him over to Boba Fett."
+      }
+    },
+    {
+      "from": "ep6",
+      "summary": {
+        "ja": "ジャバの宮殿から救い出され、エンドアで反乱軍の地上部隊を率いる。",
+        "en": "After being rescued from Jabba's palace, he leads the Rebel ground team on Endor."
+      },
+      "rank": "officer"
+    },
+    {
+      "from": "ep7",
+      "status": "dead",
+      "summary": {
+        "ja": "レイたちを助ける。息子ベンを連れ戻そうとするが、スターキラー基地で彼に殺される。",
+        "en": "He helps Rey and her companions and tries to bring his son Ben home, but Ben kills him at Starkiller Base."
+      }
+    },
+    {
+      "from": "ep9",
+      "summary": {
+        "ja": "ハンの記憶がベンの前に現れ、ベンが暗黒面を捨てるきっかけとなる。",
+        "en": "A memory of Han helps Ben turn away from the dark side."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "friend",
+      "target": "chewbacca",
+      "from": "ep4"
+    },
+    {
+      "type": "hostile",
+      "target": "greedo",
+      "from": "ep4",
+      "to": "ep4"
+    },
+    {
+      "type": "friend",
+      "target": "lando_calrissian",
+      "from": "ep5"
+    },
+    {
+      "type": "hostile",
+      "target": "darth_vader",
+      "from": "ep5",
+      "to": "ep5"
+    },
+    {
+      "type": "hostile",
+      "target": "jabba_the_hutt",
+      "from": "ep6",
+      "to": "ep6"
+    },
+    {
+      "type": "ally",
+      "target": "rey",
+      "from": "ep7",
+      "to": "ep7"
+    }
+  ]
+}

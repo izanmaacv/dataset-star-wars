@@ -1,0 +1,178 @@
+{
+  "id": "resistance",
+  "category": "faction",
+  "appear_at": "ep7",
+  "color": "#0e7490",
+  "states": [
+    {
+      "from": "ep7",
+      "name": {
+        "ja": "レジスタンス",
+        "en": "Resistance"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "レイア将軍が率い、ファースト・オーダーの拡大に対抗する。",
+        "en": "General Leia leads the Resistance against the growing power of the First Order."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "スター・ウォーズ公式データバンク（英語）",
+            "en": "Official Star Wars Databank"
+          },
+          "url": {
+            "ja": "https://www.starwars.com/databank/the-resistance",
+            "en": "https://www.starwars.com/databank/the-resistance"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep8",
+      "summary": {
+        "ja": "追撃で艦隊の大半を失うが、残った仲間がクレイトから脱出する。",
+        "en": "The Resistance loses most of its fleet in the pursuit, but its survivors escape from Crait."
+      }
+    },
+    {
+      "from": "ep9",
+      "summary": {
+        "ja": "ポーとフィンが指揮を執り、集まった援軍とともにエクセゴルで勝利する。",
+        "en": "Poe and Finn take command and win at Exegol with the help of allied reinforcements."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "leia_organa",
+      "from": "ep7",
+      "reveal_at": "ep7",
+      "role": {
+        "ja": "将軍",
+        "en": "General"
+      }
+    },
+    {
+      "id": "poe_dameron",
+      "from": "ep7",
+      "reveal_at": "ep7",
+      "to": "ep8",
+      "role": {
+        "ja": "パイロット",
+        "en": "Pilot"
+      }
+    },
+    {
+      "id": "poe_dameron",
+      "from": "ep9",
+      "reveal_at": "ep9",
+      "role": {
+        "ja": "将軍",
+        "en": "General"
+      }
+    },
+    {
+      "id": "gial_ackbar",
+      "from": "ep7",
+      "reveal_at": "ep7",
+      "role": {
+        "ja": "提督",
+        "en": "Admiral"
+      }
+    },
+    {
+      "id": "han_solo",
+      "from": "ep7",
+      "reveal_at": "ep7",
+      "role": {
+        "ja": "基地攻撃に協力",
+        "en": "Helped attack Starkiller Base"
+      }
+    },
+    {
+      "id": "chewbacca",
+      "from": "ep7",
+      "reveal_at": "ep7",
+      "role": {
+        "ja": "協力者",
+        "en": "Ally"
+      }
+    },
+    {
+      "id": "r2_d2",
+      "from": "ep7",
+      "reveal_at": "ep7",
+      "role": {
+        "ja": "支援ドロイド",
+        "en": "Support droid"
+      }
+    },
+    {
+      "id": "c_3po",
+      "from": "ep7",
+      "reveal_at": "ep7",
+      "role": {
+        "ja": "支援ドロイド",
+        "en": "Support droid"
+      }
+    },
+    {
+      "id": "bb_8",
+      "from": "ep7",
+      "reveal_at": "ep7",
+      "role": {
+        "ja": "支援ドロイド",
+        "en": "Support droid"
+      }
+    },
+    {
+      "id": "finn",
+      "from": "ep7",
+      "reveal_at": "ep7",
+      "to": "ep8",
+      "role": {
+        "ja": "協力者",
+        "en": "Ally"
+      }
+    },
+    {
+      "id": "finn",
+      "from": "ep9",
+      "reveal_at": "ep9",
+      "role": {
+        "ja": "将軍",
+        "en": "General"
+      }
+    },
+    {
+      "id": "rey",
+      "from": "ep8",
+      "reveal_at": "ep8",
+      "role": {
+        "ja": "協力者",
+        "en": "Ally"
+      }
+    },
+    {
+      "id": "rose_tico",
+      "from": "ep8",
+      "reveal_at": "ep8",
+      "role": {
+        "ja": "整備士",
+        "en": "Mechanic"
+      }
+    },
+    {
+      "id": "amilyn_holdo",
+      "from": "ep8",
+      "reveal_at": "ep8",
+      "role": {
+        "ja": "一時指揮を執った副提督",
+        "en": "Vice admiral who assumed command"
+      }
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,98 @@
+{
+  "id": "first_order",
+  "category": "faction",
+  "appear_at": "ep7",
+  "color": "#be123c",
+  "states": [
+    {
+      "from": "ep7",
+      "name": {
+        "ja": "ファースト・オーダー",
+        "en": "First Order"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "旧帝国の残党から台頭し、スターキラー基地で新共和国を攻撃する。",
+        "en": "Rising from Imperial remnants, the First Order uses Starkiller Base to attack the New Republic."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "スター・ウォーズ公式データバンク（英語）",
+            "en": "Official Star Wars Databank"
+          },
+          "url": {
+            "ja": "https://www.starwars.com/databank/the-first-order",
+            "en": "https://www.starwars.com/databank/the-first-order"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep8",
+      "summary": {
+        "ja": "レジスタンスの艦隊を追う。スノークの死後はカイロ・レンが指導者になる。",
+        "en": "The First Order pursues the Resistance fleet. Kylo Ren takes command after Snoke dies."
+      }
+    },
+    {
+      "from": "ep9",
+      "summary": {
+        "ja": "エクセゴルでファイナル・オーダーの艦隊が敗れ、各地でファースト・オーダーに対する蜂起が起こる。",
+        "en": "The Final Order fleet is defeated at Exegol, and uprisings against the First Order spread across the galaxy."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "kylo_ren",
+      "from": "ep7",
+      "reveal_at": "ep7",
+      "to": "ep7",
+      "primary": true,
+      "role": {
+        "ja": "暗黒面の戦士",
+        "en": "Dark side warrior"
+      }
+    },
+    {
+      "id": "kylo_ren",
+      "from": "ep8",
+      "reveal_at": "ep8",
+      "to": "ep8",
+      "primary": true,
+      "role": {
+        "ja": "最高指導者",
+        "en": "Supreme Leader"
+      }
+    },
+    {
+      "id": "snoke",
+      "from": "ep7",
+      "reveal_at": "ep7",
+      "role": {
+        "ja": "最高指導者",
+        "en": "Supreme Leader"
+      }
+    },
+    {
+      "id": "armitage_hux",
+      "from": "ep7",
+      "reveal_at": "ep7",
+      "role": {
+        "ja": "将軍",
+        "en": "General"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "at_war",
+      "target": "resistance",
+      "from": "ep7",
+      "reveal_at": "ep7",
+      "to": "ep9"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "wedge_antilles",
+  "appear_at": "ep4",
+  "states": [
+    {
+      "from": "ep4",
+      "name": {
+        "ja": "ウェッジ・アンティリーズ",
+        "en": "Wedge Antilles"
+      },
+      "status": "alive",
+      "rank": "member",
+      "summary": {
+        "ja": "反乱同盟軍のXウイング・パイロット。デス・スター攻撃に参加する。",
+        "en": "A Rebel X-wing pilot who flies in the attack on the Death Star."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Wedge_Antilles",
+            "en": "https://starwars.fandom.com/wiki/Wedge_Antilles"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧",
+            "en": "https://ja.wikipedia.org/wiki/スター・ウォーズの登場人物一覧"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep6",
+      "summary": {
+        "ja": "ランドとともに第2デス・スター内部へ突入し、主反応炉を破壊する。",
+        "en": "He flies into the second Death Star with Lando and helps destroy its main reactor."
+      }
+    },
+    {
+      "from": "ep9",
+      "summary": {
+        "ja": "エクセゴルへ駆けつけた援軍に加わり、ファルコンの砲座につく。",
+        "en": "He joins the reinforcements at Exegol as a gunner aboard the Falcon."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "lando_calrissian",
+      "from": "ep6",
+      "to": "ep6"
+    }
+  ]
+}

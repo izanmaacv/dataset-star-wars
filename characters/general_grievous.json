@@ -1,0 +1,42 @@
+{
+  "id": "general_grievous",
+  "appear_at": "ep3",
+  "states": [
+    {
+      "from": "ep3",
+      "name": {
+        "ja": "グリーヴァス将軍",
+        "en": "General Grievous"
+      },
+      "status": "dead",
+      "rank": "officer",
+      "summary": {
+        "ja": "分離主義勢力のドロイド軍を率いたサイボーグ。ウータパウでオビ＝ワンに倒された。",
+        "en": "The cyborg commanded the Separatist droid armies until Obi-Wan killed him on Utapau."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Grievous",
+            "en": "https://starwars.fandom.com/wiki/Grievous"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/グリーヴァス将軍",
+            "en": "https://ja.wikipedia.org/wiki/グリーヴァス将軍"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,89 @@
+{
+  "id": "yoda",
+  "appear_at": "ep5",
+  "states": [
+    {
+      "from": "ep5",
+      "name": {
+        "ja": "ヨーダ",
+        "en": "Yoda"
+      },
+      "status": "alive",
+      "rank": "master",
+      "summary": {
+        "ja": "ダゴバに隠れ住むジェダイ・マスター。ルークにフォースの修行をつける。",
+        "en": "A Jedi Master living in hiding on Dagobah, he trains Luke in the Force."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Yoda",
+            "en": "https://starwars.fandom.com/wiki/Yoda"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/ヨーダ",
+            "en": "https://ja.wikipedia.org/wiki/ヨーダ"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep6",
+      "status": "dead",
+      "summary": {
+        "ja": "ベイダーがルークの父だと認め、もう一人のスカイウォーカーの存在を伝えて息を引き取る。",
+        "en": "He confirms Vader is Luke's father and speaks of another Skywalker before dying."
+      }
+    },
+    {
+      "from": "ep1",
+      "summary": {
+        "ja": "かつてジェダイ評議会の一員として幼いアナキンの資質を見極めていた。",
+        "en": "The prequel shows him on the Jedi Council evaluating young Anakin."
+      }
+    },
+    {
+      "from": "ep2",
+      "summary": {
+        "ja": "クローン大戦の開戦時にクローン軍を率い、ジオノーシスでドゥークーと対決した。",
+        "en": "At the start of the Clone Wars, he led the clone army to Geonosis and confronted Dooku."
+      }
+    },
+    {
+      "from": "ep3",
+      "summary": {
+        "ja": "ジェダイ粛清を生き延び、シディアスと交戦したのちに身を隠したことが明かされる。",
+        "en": "The prequel shows him surviving the Jedi purge, confronting Sidious and going into hiding."
+      }
+    },
+    {
+      "from": "ep8",
+      "summary": {
+        "ja": "霊体となって現れ、失敗から学ぶことの大切さをルークに伝える。",
+        "en": "Appearing as a Force spirit, he urges Luke to learn from failure."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "emperor",
+      "from": "ep3",
+      "reveal_at": "ep3",
+      "label": {
+        "ja": "元老院で対決",
+        "en": "Duel in the Senate"
+      }
+    }
+  ]
+}

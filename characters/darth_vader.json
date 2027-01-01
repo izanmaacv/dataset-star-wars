@@ -1,0 +1,157 @@
+{
+  "id": "darth_vader",
+  "appear_at": "ep4",
+  "states": [
+    {
+      "from": "ep4",
+      "name": {
+        "ja": "ダース・ベイダー",
+        "en": "Darth Vader"
+      },
+      "status": "alive",
+      "rank": "officer",
+      "summary": {
+        "ja": "帝国に仕える暗黒面の使い手。かつての師オビ＝ワンとデス・スターで対決する。",
+        "en": "An Imperial enforcer who uses the dark side, Vader confronts his former master Obi-Wan aboard the Death Star."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Darth_Vader",
+            "en": "https://starwars.fandom.com/wiki/Darth_Vader"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/ダース・ベイダー",
+            "en": "https://ja.wikipedia.org/wiki/ダース・ベイダー"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep5",
+      "summary": {
+        "ja": "反乱軍を追い、ベスピンでルークと対決する。自分がルークの父だと明かす。",
+        "en": "He hunts the Rebels and tells Luke during their duel on Bespin that he is his father."
+      }
+    },
+    {
+      "from": "ep6",
+      "status": "dead",
+      "summary": {
+        "ja": "本名はアナキン・スカイウォーカー。皇帝を倒して息子ルークを救うが、傷がもとで亡くなる。",
+        "en": "Born Anakin Skywalker, he saves his son Luke from the Emperor and dies of his wounds."
+      },
+      "reveal_at": "ep6",
+      "aliases": {
+        "ja": [
+          "アナキン・スカイウォーカー"
+        ],
+        "en": [
+          "Anakin Skywalker"
+        ]
+      }
+    },
+    {
+      "from": "ep1",
+      "summary": {
+        "ja": "幼い頃はタトゥイーンで母シミと暮らしていた。レースで勝ち、奴隷の身分から解放された。",
+        "en": "As a child he lived with his mother Shmi on Tatooine and won his freedom in a podrace."
+      }
+    },
+    {
+      "from": "ep2",
+      "summary": {
+        "ja": "オビ＝ワンの弟子だった頃、母を失った。ジェダイの掟に背き、パドメとひそかに結婚した。",
+        "en": "As Obi-Wan's apprentice, he lost his mother and broke the Jedi Code by marrying Padmé in secret."
+      }
+    },
+    {
+      "from": "ep3",
+      "summary": {
+        "ja": "パドメを救おうとしてシディアスに従い、ダース・ベイダーとなった過去が描かれる。",
+        "en": "The prequel shows how he became Darth Vader after pledging himself to Sidious in hopes of saving Padmé."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "disciple_of",
+      "target": "obi_wan_kenobi",
+      "from": "ep4",
+      "reveal_at": "ep4",
+      "label": {
+        "ja": "かつての師弟",
+        "en": "Former master and apprentice"
+      }
+    },
+    {
+      "type": "serves",
+      "target": "emperor",
+      "from": "ep5",
+      "to": "ep5"
+    },
+    {
+      "type": "child_of",
+      "target": "shmi_skywalker",
+      "from": "ep1",
+      "reveal_at": "ep1",
+      "kind": "biological"
+    },
+    {
+      "type": "spouse",
+      "target": "padme_amidala",
+      "from": "ep2",
+      "reveal_at": "ep2",
+      "label": {
+        "ja": "かつての夫婦",
+        "en": "Historical marriage"
+      }
+    },
+    {
+      "type": "disciple_of",
+      "target": "emperor",
+      "from": "ep3",
+      "reveal_at": "ep3",
+      "label": {
+        "ja": "かつてのシスの師弟",
+        "en": "Former Sith apprenticeship"
+      }
+    },
+    {
+      "type": "ally",
+      "target": "wilhuff_tarkin",
+      "from": "ep4",
+      "to": "ep4"
+    },
+    {
+      "type": "serves",
+      "target": "watto",
+      "from": "ep1",
+      "reveal_at": "ep1",
+      "label": {
+        "ja": "かつての奴隷と主人",
+        "en": "Formerly enslaved by"
+      }
+    },
+    {
+      "type": "hostile",
+      "target": "count_dooku",
+      "from": "ep2",
+      "reveal_at": "ep2",
+      "label": {
+        "ja": "クローン大戦で対決",
+        "en": "Opponents in the Clone Wars"
+      }
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "rebel_alliance",
+  "category": "faction",
+  "appear_at": "ep4",
+  "color": "#b45309",
+  "states": [
+    {
+      "from": "ep4",
+      "name": {
+        "ja": "反乱同盟軍",
+        "en": "Rebel Alliance"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "帝国に抵抗する勢力。奪った設計図をもとに、デス・スターを破壊する。",
+        "en": "Opponents of the Empire use stolen plans to destroy the Death Star."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "スター・ウォーズ公式データバンク（英語）",
+            "en": "Official Star Wars Databank"
+          },
+          "url": {
+            "ja": "https://www.starwars.com/databank/rebel-alliance",
+            "en": "https://www.starwars.com/databank/rebel-alliance"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep6",
+      "summary": {
+        "ja": "イウォークの協力を得てエンドアで帝国軍に勝ち、第2デス・スターを破壊する。",
+        "en": "With Ewok help the Alliance defeats Imperial forces at Endor and destroys the second Death Star."
+      }
+    },
+    {
+      "from": "ep7",
+      "status": "dissolved",
+      "summary": {
+        "ja": "帝国と戦った旧反乱同盟軍。後の時代には別組織のレジスタンスが活動している。",
+        "en": "The former Alliance fought the Empire. In the later era, a separate Resistance fights the First Order."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "leia_organa",
+      "from": "ep4",
+      "reveal_at": "ep4",
+      "to": "ep3",
+      "role": {
+        "ja": "反乱軍の指導者",
+        "en": "Rebel leader"
+      }
+    },
+    {
+      "id": "luke_skywalker",
+      "from": "ep4",
+      "reveal_at": "ep4",
+      "role": {
+        "ja": "パイロット",
+        "en": "Pilot"
+      }
+    },
+    {
+      "id": "han_solo",
+      "from": "ep4",
+      "reveal_at": "ep4",
+      "to": "ep5",
+      "role": {
+        "ja": "協力者",
+        "en": "Ally"
+      }
+    },
+    {
+      "id": "han_solo",
+      "from": "ep6",
+      "reveal_at": "ep6",
+      "to": "ep3",
+      "role": {
+        "ja": "将軍",
+        "en": "General"
+      }
+    },
+    {
+      "id": "chewbacca",
+      "from": "ep4",
+      "reveal_at": "ep4",
+      "to": "ep3",
+      "role": {
+        "ja": "協力者",
+        "en": "Ally"
+      }
+    },
+    {
+      "id": "wedge_antilles",
+      "from": "ep4",
+      "reveal_at": "ep4",
+      "role": {
+        "ja": "パイロット",
+        "en": "Pilot"
+      }
+    },
+    {
+      "id": "r2_d2",
+      "from": "ep4",
+      "reveal_at": "ep4",
+      "to": "ep3",
+      "role": {
+        "ja": "支援ドロイド",
+        "en": "Support droid"
+      }
+    },
+    {
+      "id": "c_3po",
+      "from": "ep4",
+      "reveal_at": "ep4",
+      "to": "ep3",
+      "role": {
+        "ja": "支援ドロイド",
+        "en": "Support droid"
+      }
+    },
+    {
+      "id": "lando_calrissian",
+      "from": "ep6",
+      "reveal_at": "ep6",
+      "role": {
+        "ja": "将軍",
+        "en": "General"
+      }
+    },
+    {
+      "id": "mon_mothma",
+      "from": "ep6",
+      "reveal_at": "ep6",
+      "role": {
+        "ja": "同盟軍の指導者",
+        "en": "Alliance leader"
+      }
+    },
+    {
+      "id": "gial_ackbar",
+      "from": "ep6",
+      "reveal_at": "ep6",
+      "to": "ep3",
+      "role": {
+        "ja": "提督",
+        "en": "Admiral"
+      }
+    }
+  ],
+  "relations": []
+}

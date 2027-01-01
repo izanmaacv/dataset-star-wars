@@ -1,0 +1,71 @@
+{
+  "id": "jar_jar_binks",
+  "appear_at": "ep1",
+  "states": [
+    {
+      "from": "ep1",
+      "name": {
+        "ja": "ジャー・ジャー・ビンクス",
+        "en": "Jar Jar Binks"
+      },
+      "status": "alive",
+      "rank": "officer",
+      "summary": {
+        "ja": "クワイ＝ガンに助けられたグンガン。ナブーの戦いで仲間とともに通商連合の軍に立ち向かった。",
+        "en": "A Gungan rescued by Qui-Gon, he fought the Trade Federation army with his people on Naboo."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ウーキーペディア（英語）",
+            "en": "Wookieepedia (English)"
+          },
+          "url": {
+            "ja": "https://starwars.fandom.com/wiki/Jar_Jar_Binks",
+            "en": "https://starwars.fandom.com/wiki/Jar_Jar_Binks"
+          }
+        },
+        {
+          "label": {
+            "ja": "ウィキペディア（日本語）",
+            "en": "Wikipedia (Japanese)"
+          },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/ジャー・ジャー・ビンクス",
+            "en": "https://ja.wikipedia.org/wiki/ジャー・ジャー・ビンクス"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep2",
+      "summary": {
+        "ja": "ナブーの元老院代表として、共和国最高議長に非常時大権を与える動議を出した。",
+        "en": "As a representative of Naboo, he moved to grant emergency powers to the Republic's Supreme Chancellor."
+      },
+      "rank": "officer"
+    }
+  ],
+  "relations": [
+    {
+      "type": "ally",
+      "target": "qui_gon_jinn",
+      "from": "ep1",
+      "reveal_at": "ep1",
+      "label": {
+        "ja": "ナブーでの協力",
+        "en": "Allies on Naboo"
+      }
+    },
+    {
+      "type": "ally",
+      "target": "padme_amidala",
+      "from": "ep1",
+      "reveal_at": "ep1",
+      "label": {
+        "ja": "ナブー奪還で協力",
+        "en": "Allies in retaking Naboo"
+      }
+    }
+  ]
+}
