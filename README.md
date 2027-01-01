@@ -2,12 +2,12 @@
 
 # dataset-star-wars
 
-[relationship-visualizer](https://github.com/izanmaacv/relationship-visualizer) 用の、映画『スター・ウォーズ』エピソード1〜9の非公式人物相関データです。映画の公開順（4 → 5 → 6 → 1 → 2 → 3 → 7 → 8 → 9）で、人物、家族、師弟関係、勢力の変化をたどれます。スピンオフ、テレビシリーズ、小説などは対象外です。
+[相関図ビューアー](https://github.com/izanmaacv/relationship-visualizer) 用の、映画『スター・ウォーズ』エピソード1〜9の非公式人物相関データです。映画の公開順（4 → 5 → 6 → 1 → 2 → 3 → 7 → 8 → 9）で、人物、家族、師弟関係、勢力の変化をたどれます。スピンオフ、テレビシリーズ、小説などは対象外です。
 
 ## 見る・使う
 
 1. このリポジトリの `dist/dataset.json` を手元に保存します。
-2. [relationship-visualizer](https://relationship-visualizer.izanma-acv.workers.dev/) を開きます。
+2. [相関図ビューアー](https://relationship-visualizer.izanma-acv.workers.dev/) を開きます。
 3. 左上の作品名をクリックし、「手元の dataset.json を開く」で保存したファイルを選びます。ファイルはブラウザの外に送信されません。
 
 初めて観る方は、ネタバレ防止をオンにしたまま、視聴済みの最後の作品まで進めてください。JSONを直接開いたり、出典や外部リンクを開いたりすると、先の展開が目に入ることがあります。
