@@ -36,6 +36,10 @@
           }
         }
       ]
+    },
+    {
+      "from": "ep2",
+      "importance": "minor"
     }
   ],
   "relations": [

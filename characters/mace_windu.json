@@ -51,6 +51,10 @@
         "ja": "シディアスの正体を知って拘束に向かったが、アナキンに阻まれ、シディアスに倒された。",
         "en": "He confronted Sidious after learning his identity, but Anakin intervened and Sidious killed him."
       }
+    },
+    {
+      "from": "ep7",
+      "importance": "minor"
     }
   ],
   "relations": [

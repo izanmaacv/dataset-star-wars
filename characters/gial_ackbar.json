@@ -55,6 +55,10 @@
         "ja": "ファースト・オーダーの攻撃がレジスタンス旗艦の艦橋を直撃し、死亡する。",
         "en": "He is killed when the First Order attacks the bridge of the Resistance flagship."
       }
+    },
+    {
+      "from": "ep9",
+      "importance": "minor"
     }
   ],
   "relations": []

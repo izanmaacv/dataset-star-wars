@@ -43,6 +43,10 @@
         "ja": "過去のモス・エスパのポッドレースで、観客の前に姿を見せた。",
         "en": "He presides over the Mos Espa podrace shown in the prequel."
       }
+    },
+    {
+      "from": "ep1",
+      "importance": "minor"
     }
   ],
   "relations": []

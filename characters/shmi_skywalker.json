@@ -44,6 +44,10 @@
         "ja": "クリーグ・ラーズに解放されて結婚した。タスケン・レイダーにさらわれ、駆けつけた息子の腕の中で亡くなった。",
         "en": "She was freed by Cliegg Lars and married him. Tusken Raiders abducted her, and she died in her son's arms."
       }
+    },
+    {
+      "from": "ep3",
+      "importance": "minor"
     }
   ],
   "relations": [

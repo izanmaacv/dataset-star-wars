@@ -48,6 +48,10 @@
         "ja": "エンドア戦中、旗艦エグゼキューターが第2デス・スターに衝突して死亡する。",
         "en": "He dies when the flagship Executor crashes into the second Death Star at Endor."
       }
+    },
+    {
+      "from": "ep1",
+      "importance": "minor"
     }
   ],
   "relations": [
