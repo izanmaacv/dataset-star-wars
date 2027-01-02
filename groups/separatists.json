@@ -68,5 +68,12 @@
       }
     }
   ],
-  "relations": []
+  "relations": [
+    {
+      "type": "subject_of",
+      "target": "sith",
+      "from": "ep2",
+      "to": "ep3"
+    }
+  ]
 }

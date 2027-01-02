@@ -10,7 +10,7 @@
         "ja": "ジェダイ・オーダー",
         "en": "Jedi Order"
       },
-      "status": "dissolved",
+      "status": "active",
       "summary": {
         "ja": "かつて銀河の平和を守ったジェダイの組織。帝国の時代には、オビ＝ワンがその教えを伝える。",
         "en": "The Jedi once defended peace in the galaxy. In the Imperial era, Obi-Wan passes on their teachings."
@@ -138,6 +138,24 @@
         "ja": "かつての共和国の守護者",
         "en": "Former guardians of the Republic"
       }
+    },
+    {
+      "type": "ally",
+      "target": "rebel_alliance",
+      "from": "ep4",
+      "to": "ep6"
+    },
+    {
+      "type": "ally",
+      "target": "resistance",
+      "from": "ep8",
+      "to": "ep9"
+    },
+    {
+      "type": "hostile",
+      "target": "first_order",
+      "from": "ep7",
+      "to": "ep9"
     }
   ]
 }

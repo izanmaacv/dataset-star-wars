@@ -93,6 +93,12 @@
       "from": "ep7",
       "reveal_at": "ep7",
       "to": "ep9"
+    },
+    {
+      "type": "subject_of",
+      "target": "sith",
+      "from": "ep9",
+      "to": "ep9"
     }
   ]
 }

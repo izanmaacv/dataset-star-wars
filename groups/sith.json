@@ -38,6 +38,7 @@
     },
     {
       "from": "ep1",
+      "status": "active",
       "summary": {
         "ja": "共和国末期、滅びたと思われていたシスがダース・モールの登場で姿を現していた。",
         "en": "The prequel shows the return of the Sith, long thought extinct, with the appearance of Darth Maul."
@@ -51,10 +52,15 @@
       }
     },
     {
+      "from": "ep7",
+      "status": "dissolved"
+    },
+    {
       "from": "ep9",
+      "status": "active",
       "summary": {
-        "ja": "シディアスはエクセゴルで戻ってくるが、レイに敗れる。",
-        "en": "Sidious returns on Exegol but is defeated by Rey."
+        "ja": "エクセゴルに戻ったシディアスはシスを率いるが、レイに敗れる。",
+        "en": "Sidious returns on Exegol to lead the Sith, but Rey defeats him."
       }
     }
   ],
@@ -104,13 +110,8 @@
     {
       "type": "hostile",
       "target": "jedi_order",
-      "from": "ep1",
-      "reveal_at": "ep1",
-      "to": "ep3",
-      "label": {
-        "ja": "共和国末期の対立",
-        "en": "Rivals during the Republic's final years"
-      }
+      "from": "ep4",
+      "to": "ep9"
     }
   ]
 }

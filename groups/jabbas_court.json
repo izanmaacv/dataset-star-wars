@@ -1,0 +1,67 @@
+{
+  "id": "jabbas_court",
+  "category": "organization",
+  "appear_at": "ep4",
+  "color": "#92400e",
+  "states": [
+    {
+      "from": "ep4",
+      "name": {
+        "ja": "ジャバ・ザ・ハットの宮廷",
+        "en": "Jabba's court"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "ジャバの依頼で動く賞金稼ぎグリードも属する、タトゥイーンの犯罪勢力。",
+        "en": "Jabba's criminal circle on Tatooine includes the bounty hunter Greedo, who works for him."
+      }
+    },
+    {
+      "from": "ep6",
+      "summary": {
+        "ja": "宮殿にはジャバの部下や賞金稼ぎが集まり、ハンが囚われていた。",
+        "en": "Jabba's palace is home to his followers and bounty hunters, and holds Han captive."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "スター・ウォーズ公式データバンク（英語）",
+            "en": "Official Star Wars Databank"
+          },
+          "url": {
+            "ja": "https://www.starwars.com/databank/jabba-the-hutts-palace",
+            "en": "https://www.starwars.com/databank/jabba-the-hutts-palace"
+          }
+        }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "greedo",
+      "from": "ep4",
+      "role": {
+        "ja": "賞金稼ぎ",
+        "en": "Bounty hunter"
+      }
+    },
+    {
+      "id": "jabba_the_hutt",
+      "from": "ep6",
+      "role": {
+        "ja": "犯罪王",
+        "en": "Crime lord"
+      }
+    },
+    {
+      "id": "boba_fett",
+      "from": "ep6",
+      "role": {
+        "ja": "賞金稼ぎ",
+        "en": "Bounty hunter"
+      }
+    }
+  ],
+  "relations": []
+}
