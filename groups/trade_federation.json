@@ -1,6 +1,6 @@
 {
   "id": "trade_federation",
-  "category": "organization",
+  "category": "faction",
   "appear_at": "ep1",
   "color": "#0f766e",
   "states": [
