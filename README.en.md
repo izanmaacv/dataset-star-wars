@@ -16,8 +16,8 @@ For a first viewing, leave spoiler protection on and advance only as far as the 
 
 | Item | Value |
 |---|---|
-| Data format | `1.0` |
-| Compatible tool | `1.0.0` or later |
+| Data format | `1.4` |
+| Compatible tool | `1.8.0` or later |
 | Check | `node tools/dataset.mjs version` |
 
 ## License
