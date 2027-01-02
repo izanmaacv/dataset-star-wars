@@ -1,4 +1,4 @@
-// relationship-visualizer v1.0.0（40ce122）の scripts/dataset.ts から生成。手で編集しない。relationship-visualizer（MIT License, Copyright (c) 2026 izanmaacv）とZod（MIT License, Copyright (c) 2025 Colin McDonnell）を含む。
+// relationship-visualizer v1.6.0（dfd55b6）の scripts/dataset.ts から生成。手で編集しない。relationship-visualizer（MIT License, Copyright (c) 2026 izanmaacv）とZod（MIT License, Copyright (c) 2025 Colin McDonnell）を含む。
 var __defProp = Object.defineProperty;
 var __export = (target, all) => {
   for (var name in all)
@@ -152,7 +152,7 @@ var coreRelationTypes = {
     strength: 6
   },
   succeeds: {
-    label: { ja: "\u5148\u4EE3", en: "Predecessor" },
+    label: { ja: "\u7D99\u627F", en: "Succession" },
     inverseLabel: { ja: "\u5F8C\u7D99\u8005", en: "Successor" },
     category: "political",
     directed: true,
@@ -265,6 +265,12 @@ function validateDataset({ meta: meta3, characters, groups }) {
   const error62 = (where, message) => issues.push({ level: "error", where, message });
   const warn = (where, message) => issues.push({ level: "warning", where, message });
   if (meta3.schema_version === "0.1") warn("meta.schema_version", 'schema_version \u3092 "1.0" \u306B\u3057\u3066\u304F\u3060\u3055\u3044');
+  if (meta3.category_labels !== void 0) {
+    const [major, minor] = meta3.schema_version.split(".").map(Number);
+    if (major < 1 || major === 1 && minor < 1) {
+      error62("meta.category_labels", 'category_labels \u306F\u5F62\u5F0F 1.1 \u4EE5\u964D\u3067\u4F7F\u3048\u307E\u3059\u3002schema_version \u3092 "1.1" \u306B\u3057\u3066\u304F\u3060\u3055\u3044');
+    }
+  }
   const scale = createTimeScale(meta3);
   const types = relationTypesFor(meta3);
   const ranks = new Set((meta3.ranks ?? []).map((r) => r.id));
@@ -275,6 +281,34 @@ function validateDataset({ meta: meta3, characters, groups }) {
       error62(where, `${key} \u306E\u6642\u70B9\u300C${value}\u300D\u304C\u6642\u9593\u8EF8\u306B\u3042\u308A\u307E\u305B\u3093`);
     }
   };
+  const checkGroupingChanges = (path, field, changes) => {
+    if (!changes) return;
+    const [major, minor] = meta3.schema_version.split(".").map(Number);
+    if (major < 1 || major === 1 && minor < 2) {
+      error62(path, `${field} \u306F\u5F62\u5F0F 1.2 \u4EE5\u964D\u3067\u4F7F\u3048\u307E\u3059\u3002schema_version \u3092 "1.2" \u306B\u3057\u3066\u304F\u3060\u3055\u3044`);
+    }
+    let previous;
+    changes.forEach(({ from }, index) => {
+      const where = `${path}[${index}].from`;
+      checkTime(where, "from", from);
+      const at = scale.start(from);
+      if (at === void 0) return;
+      if (previous !== void 0 && at <= previous) {
+        error62(where, `${field} \u306E from \u306F\u6642\u9593\u8EF8\u306E\u9806\u306B\u6607\u9806\u3067\u4E26\u3079\u3066\u304F\u3060\u3055\u3044`);
+      }
+      previous = at;
+    });
+  };
+  checkGroupingChanges(
+    "meta.layout.faction.group_by_changes",
+    "group_by_changes",
+    meta3.layout?.faction?.group_by_changes
+  );
+  checkGroupingChanges(
+    "meta.layout.network.direction_by_changes",
+    "direction_by_changes",
+    meta3.layout?.network?.direction_by_changes
+  );
   const checkPeriod = (where, period2, appearAt = []) => {
     for (const key of PERIOD_KEYS) checkTime(where, key, period2[key]);
     if (period2.from && period2.to) {
@@ -480,8 +514,8 @@ function validateDataset({ meta: meta3, characters, groups }) {
 }
 
 // src/schema/version.ts
-var APP_VERSION = "1.0.0";
-var FORMAT_VERSION = "1.0";
+var APP_VERSION = "1.6.0";
+var FORMAT_VERSION = "1.2";
 function checkFormatVersion(v) {
   if (v === "0.1") return { ok: true, legacy: true };
   if (typeof v !== "string") return { ok: false, message: "\u5BFE\u5FDC\u3057\u3066\u3044\u306A\u3044\u5F62\u5F0F\u306E\u756A\u53F7\u3067\u3059" };
@@ -20327,6 +20361,7 @@ var layout = external_exports.strictObject({
     lineage: external_exports.array(external_exports.string()).optional(),
     axis: external_exports.array(id).optional(),
     direction_by: directionBy.optional(),
+    direction_by_changes: external_exports.array(external_exports.strictObject({ from: time3, direction_by: directionBy })).optional(),
     direction_pull: strength.optional()
   }).optional(),
   tree: external_exports.strictObject({
@@ -20335,6 +20370,7 @@ var layout = external_exports.strictObject({
   }).optional(),
   faction: external_exports.strictObject({
     group_by: groupBy.optional(),
+    group_by_changes: external_exports.array(external_exports.strictObject({ from: time3, group_by: groupBy })).optional(),
     ally_distance: external_exports.number().positive().optional(),
     hostile_distance: external_exports.number().positive().optional()
   }).optional()
@@ -20347,6 +20383,12 @@ var metaBase = {
   supported_langs: external_exports.array(external_exports.string()).min(1),
   ranks: external_exports.array(external_exports.strictObject({ id, order: external_exports.number(), label: localized })).optional(),
   custom_relation_types: external_exports.array(customRelationType).optional(),
+  category_labels: external_exports.strictObject({
+    nation: localized.optional(),
+    house: localized.optional(),
+    faction: localized.optional(),
+    organization: localized.optional()
+  }).optional(),
   layout: layout.optional()
 };
 var calendar = external_exports.union([
