@@ -1,0 +1,52 @@
+{
+  "id": "naboo",
+  "category": "nation",
+  "appear_at": "ep1",
+  "color": "#059669",
+  "states": [
+    {
+      "from": "ep1",
+      "name": {
+        "ja": "ナブー",
+        "en": "Naboo"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "人間のナブー人とグンガンが共に暮らす惑星。女王パドメはグンガンの協力を得て侵攻を退けた。",
+        "en": "A world shared by Naboo humans and Gungans. Queen Padmé repelled the invasion with Gungan help."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "スター・ウォーズ公式データバンク（英語）",
+            "en": "Official Star Wars Databank"
+          },
+          "url": {
+            "ja": "https://www.starwars.com/databank/naboo",
+            "en": "https://www.starwars.com/databank/naboo"
+          }
+        }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "padme_amidala",
+      "from": "ep1",
+      "role": {
+        "ja": "ナブー出身",
+        "en": "Naboo native"
+      }
+    },
+    {
+      "id": "jar_jar_binks",
+      "from": "ep1",
+      "role": {
+        "ja": "ナブーのグンガン",
+        "en": "Gungan from Naboo"
+      }
+    }
+  ],
+  "relations": []
+}

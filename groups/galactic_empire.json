@@ -118,6 +118,12 @@
         "ja": "ジェダイ粛清",
         "en": "Jedi purge"
       }
+    },
+    {
+      "type": "subject_of",
+      "target": "sith",
+      "from": "ep5",
+      "to": "ep3"
     }
   ]
 }

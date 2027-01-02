@@ -1,0 +1,64 @@
+{
+  "id": "trade_federation",
+  "category": "organization",
+  "appear_at": "ep1",
+  "color": "#0f766e",
+  "states": [
+    {
+      "from": "ep1",
+      "name": {
+        "ja": "通商連合",
+        "en": "Trade Federation"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "通商路の課税をめぐる争いからナブーを封鎖し、侵攻した商業組織。",
+        "en": "A corporate organization that blockaded and invaded Naboo over trade-route taxation."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "スター・ウォーズ公式データバンク（英語）",
+            "en": "Official Star Wars Databank"
+          },
+          "url": {
+            "ja": "https://www.starwars.com/databank/trade-federation",
+            "en": "https://www.starwars.com/databank/trade-federation"
+          }
+        }
+      ]
+    },
+    {
+      "from": "ep2",
+      "summary": {
+        "ja": "クローン戦争では分離主義勢力に加わり、ドロイド軍を支援した。",
+        "en": "During the Clone Wars, it joined the Separatists and backed their droid army."
+      }
+    }
+  ],
+  "belongs_to": [
+    {
+      "id": "separatists",
+      "from": "ep2",
+      "to": "ep3"
+    }
+  ],
+  "members": [
+    {
+      "id": "nute_gunray",
+      "from": "ep1",
+      "role": {
+        "ja": "総督",
+        "en": "Viceroy"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "hostile",
+      "target": "naboo",
+      "from": "ep1",
+      "to": "ep1"
+    }
+  ]
+}

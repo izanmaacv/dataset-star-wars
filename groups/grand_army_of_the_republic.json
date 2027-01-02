@@ -1,0 +1,51 @@
+{
+  "id": "grand_army_of_the_republic",
+  "category": "organization",
+  "appear_at": "ep2",
+  "color": "#0284c7",
+  "states": [
+    {
+      "from": "ep2",
+      "name": {
+        "ja": "共和国グランド・アーミー",
+        "en": "Grand Army of the Republic"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "共和国が編成したクローン軍。ジオノーシスの戦いで独立星系同盟軍と交戦した。",
+        "en": "The Republic's clone army enters battle against the Confederacy on Geonosis."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "スター・ウォーズ公式データバンク（英語）",
+            "en": "Official Star Wars Databank"
+          },
+          "url": {
+            "ja": "https://www.starwars.com/databank/clone-troopers",
+            "en": "https://www.starwars.com/databank/clone-troopers"
+          }
+        }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "cody",
+      "from": "ep3",
+      "role": {
+        "ja": "第212大隊のクローン指揮官",
+        "en": "Clone commander of the 212th Attack Battalion"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "subject_of",
+      "target": "galactic_republic",
+      "from": "ep2",
+      "to": "ep3"
+    }
+  ]
+}
