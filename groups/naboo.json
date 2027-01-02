@@ -1,6 +1,6 @@
 {
   "id": "naboo",
-  "category": "nation",
+  "category": "faction",
   "appear_at": "ep1",
   "color": "#059669",
   "states": [

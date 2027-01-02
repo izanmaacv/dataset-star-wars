@@ -53,6 +53,7 @@
       "id": "nute_gunray",
       "from": "ep2",
       "reveal_at": "ep2",
+      "primary": true,
       "role": {
         "ja": "通商連合総督",
         "en": "Trade Federation viceroy"
