@@ -44,6 +44,10 @@
         "ja": "シスの弟子としてシディアスに従ったが、彼の指示を受けたアナキンに処刑された。",
         "en": "He served Sidious as a Sith apprentice, but Anakin executed him at Sidious's urging."
       }
+    },
+    {
+      "from": "ep7",
+      "importance": "minor"
     }
   ],
   "relations": [

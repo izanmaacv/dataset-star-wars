@@ -40,6 +40,10 @@
         "ja": "ホルド副提督",
         "en": "Vice Admiral Holdo"
       }
+    },
+    {
+      "from": "ep9",
+      "importance": "minor"
     }
   ],
   "relations": []

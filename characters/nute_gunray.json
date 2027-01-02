@@ -51,6 +51,10 @@
         "ja": "ムスタファーに集められた分離主義勢力の幹部の一人として、ベイダーに殺された。",
         "en": "Vader killed him on Mustafar, where the Separatist leaders had gathered."
       }
+    },
+    {
+      "from": "ep7",
+      "importance": "minor"
     }
   ],
   "relations": []

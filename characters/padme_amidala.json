@@ -52,6 +52,10 @@
         "ja": "暗黒面に落ちたアナキンを説得できず、双子のルークとレイアを産んだあと亡くなったことが明かされる。",
         "en": "She failed to turn Anakin back from the dark side and died after giving birth to Luke and Leia."
       }
+    },
+    {
+      "from": "ep7",
+      "importance": "minor"
     }
   ],
   "relations": [
