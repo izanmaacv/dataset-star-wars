@@ -29,11 +29,18 @@
       ]
     }
   ],
-  "belongs_to": [],
+  "belongs_to": [
+    {
+      "id": "galactic_republic",
+      "from": "ep1",
+      "to": "ep3"
+    }
+  ],
   "members": [
     {
       "id": "padme_amidala",
       "from": "ep1",
+      "primary": true,
       "role": {
         "ja": "ナブー出身",
         "en": "Naboo native"
@@ -42,6 +49,7 @@
     {
       "id": "jar_jar_binks",
       "from": "ep1",
+      "primary": true,
       "role": {
         "ja": "ナブーのグンガン",
         "en": "Gungan from Naboo"

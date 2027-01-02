@@ -50,7 +50,6 @@
       "id": "padme_amidala",
       "from": "ep1",
       "reveal_at": "ep1",
-      "primary": true,
       "role": {
         "ja": "ナブーの代表",
         "en": "Representative of Naboo"
@@ -60,7 +59,6 @@
       "id": "jar_jar_binks",
       "from": "ep2",
       "reveal_at": "ep2",
-      "primary": true,
       "role": {
         "ja": "元老院代表",
         "en": "Senate representative"
